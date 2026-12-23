@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paris Honeycomb — Design Comparison</title>
+<style>
+  :root { --red:#a51f2d; --red-dark:#7d1723; --ivory:#fff9f0; --ink:#2b1718; --muted:#6f5558; --line:#e5c2c2; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:#f4eee6; color:var(--ink); font-family:Inter,ui-sans-serif,system-ui,sans-serif; line-height:1.5; }
+  header { max-width:1200px; margin:0 auto; padding:30px 24px 20px; }
+  .eyebrow { color:var(--red-dark); font-size:11px; font-weight:800; letter-spacing:.18em; text-transform:uppercase; }
+  h1 { margin:8px 0 8px; font-family:Georgia,serif; font-size:clamp(30px,5vw,48px); line-height:1.05; }
+  header p { max-width:720px; margin:0; color:var(--muted); font-size:14px; }
+  .comparison { max-width:1200px; margin:0 auto; padding:0 24px 30px; display:grid; grid-template-columns:1fr 1fr; gap:20px; align-items:start; }
+  .option { background:var(--ivory); border:1px solid var(--red); border-radius:12px; padding:20px; box-shadow:0 12px 30px rgba(90,20,30,.08); }
+  .option.cards { background:#ffffff; border-color:#d8c7b8; }
+  .label { display:inline-block; color:var(--red-dark); font-size:10px; font-weight:800; letter-spacing:.16em; text-transform:uppercase; }
+  .cards .label { color:#6f5558; }
+  h2 { margin:7px 0 5px; font-family:Georgia,serif; font-size:27px; line-height:1.1; }
+  .option > p { margin:0 0 12px; color:var(--muted); font-size:12px; }
+  svg { display:block; width:100%; height:auto; margin:0 auto; }
+  .notes { margin:12px 0 0; padding:0; list-style:none; display:grid; gap:6px; color:var(--muted); font-size:12px; }
+  .notes li::before { content:'✓'; color:var(--red); font-weight:800; margin-right:7px; }
+  .cards .notes li::before { color:#8b6f5c; }
+  .legend { display:flex; flex-wrap:wrap; gap:10px; margin-top:12px; color:var(--muted); font-size:11px; }
+  .note { max-width:1200px; margin:0 auto; padding:0 24px 28px; color:var(--muted); font-size:12px; }
+  @media (max-width:800px) { .comparison { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">Preview only · not published</div>
+  <h1>Two honeycomb directions</h1>
+  <p>A side-by-side look at the recommended transit-menu cover and Option 2 district cards. The main café app has not been changed.</p>
+</header>
+<main class="comparison">
+  <section class="option recommended">
+    <div class="label">Recommended</div>
+    <h2>Transit + menu cover</h2>
+    <p>Ivory paper, red hex outlines, a subtle route line, and seal-style café counts.</p>
+    <svg id="map-recommended" viewBox="0 0 650 515" role="img" aria-label="Recommended transit menu cover hex map"></svg>
+    <div class="legend"><span>♨ Historic</span><span>✦ Modern</span><span>☕ Cozy</span><span>● Café count</span></div>
+    <ul class="notes">
+      <li>Cleanest for the café-menu flow</li>
+      <li>Red route and count seals add Paris character</li>
+      <li>Keeps specialties off the main map</li>
+    </ul>
+  </section>
+  <section class="option cards">
+    <div class="label">Option 2</div>
+    <h2>District cards</h2>
+    <p>More information sits inside each hex, making the map easier to scan as cards.</p>
+    <svg id="map-cards" viewBox="0 0 650 515" role="img" aria-label="District cards hex map"></svg>
+    <ul class="notes">
+      <li>Neighbourhood and café count inside each tile</li>
+      <li>Card-like tiles for browsing districts</li>
+      <li>More text on the main map</li>
+    </ul>
+  </section>
+</main>
+<div class="note">Preview only. No publishing or main-app changes have been made.</div>
+<script>
+const POS = {
+  18:[3,0],19:[4,0],17:[2,1],9:[3,1],10:[4,1],20:[5,1],
+  16:[1,2],8:[2,2],2:[3,2],3:[4,2],11:[5,2],7:[2,3],1:[3,3],
+  4:[4,3],12:[5,3],15:[1,4],6:[2,4],5:[3,4],13:[4,4],14:[3,5]
+};
+const INFO = {
+  1:['Louvre',5],2:['Bourse',3],3:['Marais',3],4:['Hôtel-de-Ville',3],5:['Latin Quarter',3],
+  6:['St-Germain',6],7:['Rue Cler',3],8:['Madeleine',3],9:['Opéra',3],10:['Canal St-Martin',4],
+  11:['Bastille',4],12:['Vincennes',1],13:['Chinatown',2],14:['Montparnasse',1],15:['Citroën',2],
+  16:['Trocadéro',2],17:['Batignolles',2],18:['Montmartre',3],19:['Belleville',1],20:['Père Lachaise',2]
+};
+const NS = 'http://www.w3.org/2000/svg';
+function el(tag, attrs) { const node=document.createElementNS(NS,tag); Object.entries(attrs).forEach(([k,v])=>node.setAttribute(k,v)); return node; }
+function text(value, attrs) { const node=el('text',attrs); node.textContent=value; return node; }
+function center(c,r) { const R=50,W=R*Math.sqrt(3); return [c*W+(r%2===1?W/2:0)+82,r*75+52]; }
+function hexPath(cx,cy) {
+  const R=50, pts=Array.from({length:6},(_,i)=>{ const a=Math.PI/180*(60*i-90); return [cx+R*Math.cos(a),cy+R*Math.sin(a)]; });
+  let d='';
+  for(let i=0;i<6;i++) { const cur=pts[i],prev=pts[(i+5)%6],next=pts[(i+1)%6]; const ip=[prev[0]-cur[0],prev[1]-cur[1]],il=Math.hypot(...ip),op=[next[0]-cur[0],next[1]-cur[1]],ol=Math.hypot(...op); const s=[cur[0]+9*ip[0]/il,cur[1]+9*ip[1]/il],e=[cur[0]+9*op[0]/ol,cur[1]+9*op[1]/ol]; d+=(i===0?`M ${s[0]},${s[1]} `: `L ${s[0]},${s[1]} `)+`Q ${cur[0]},${cur[1]} ${e[0]},${e[1]} `; }
+  return d+'Z';
+}
+function renderMap(id, mode) {
+  const svg=document.getElementById(id); svg.innerHTML='';
+  if(mode==='recommended') {
+    const points=Object.entries(POS).map(([n,[c,r]])=>center(c,r).join(',')).join(' ');
+    svg.appendChild(el('polyline',{points,fill:'none',stroke:'#b4232f','stroke-width':2,'stroke-dasharray':'5 5',opacity:.35}));
+  }
+  Object.entries(POS).forEach(([num,[c,r]])=>{
+    const n=Number(num),[cx,cy]=center(c,r),selected=mode==='recommended'&&n===6,[name,count]=INFO[n];
+    const group=el('g',{});
+    group.appendChild(el('path',{d:hexPath(cx,cy),fill:selected?'#7d1723':mode==='recommended'?'#fff9f0':'#ffffff',stroke:mode==='recommended'?'#b4232f':'#c9b8aa','stroke-width':mode==='recommended'?1.5:1.2}));
+    const foreground=selected?'#fff9f0':'#2b1718';
+    group.appendChild(text(mode==='recommended'?String(n):name,{x:cx,y:mode==='recommended'?cy-8:cy-5,'text-anchor':'middle','font-family':mode==='recommended'?'Arial':'Georgia','font-size':mode==='recommended'?15:12,'font-weight':700,fill:foreground}));
+    if(mode==='recommended') {
+      group.appendChild(text(name.length>13?name.slice(0,12)+'…':name,{x:cx,y:cy+10,'text-anchor':'middle','font-family':'Arial','font-size':8,fill:selected?'#fff9f0':'#6f5558'}));
+      group.appendChild(el('circle',{cx:cx+28,cy:cy-27,r:9,fill:selected?'#fff9f0':'#a51f2d',stroke:selected?'#7d1723':'#fff9f0','stroke-width':1.5}));
+      group.appendChild(text(count,{x:cx+28,y:cy-27,'text-anchor':'middle','font-family':'Arial','font-size':9,'font-weight':800,fill:selected?'#7d1723':'#fff9f0'}));
+      group.appendChild(text('☕',{x:cx,y:cy-28,'text-anchor':'middle','font-size':12,fill:foreground}));
+    } else {
+      group.appendChild(text(count+' cafés',{x:cx,y:cy+13,'text-anchor':'middle','font-family':'Arial','font-size':9,'font-weight':700,fill:'#a51f2d'}));
+    }
+    svg.appendChild(group);
+  });
+}
+renderMap('map-recommended','recommended');
+renderMap('map-cards','cards');
+</script>
+</body>
+</html>

@@ -1,0 +1,1426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu Paris Font — Side-by-side Preview</title>
+<style>
+  :root { --paper:#fffaf0; --ink:#24211d; --red:#c43b24; --muted:#6f5b4f; --cream:#f7f0df; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--cream); color:var(--ink); font-family:"Courier New",Courier,monospace; }
+  header { max-width:1600px; margin:0 auto; padding:28px 24px 18px; }
+  .eyebrow { color:var(--red); font-size:11px; font-weight:800; letter-spacing:.18em; text-transform:uppercase; }
+  h1 { margin:8px 0; font-family:Georgia,serif; font-size:clamp(28px,4vw,46px); line-height:1.05; }
+  header p { max-width:900px; margin:0; color:var(--muted); font-size:14px; line-height:1.6; }
+  .comparison { max-width:1600px; margin:0 auto; padding:0 24px 24px; display:grid; grid-template-columns:1fr 1fr; gap:18px; align-items:start; }
+  .panel { min-width:0; background:var(--paper); border:1px solid var(--red); }
+  .panel-label { padding:12px 16px; border-bottom:1px solid var(--red); color:var(--red); font-size:12px; font-weight:800; letter-spacing:.08em; text-transform:uppercase; }
+  iframe { display:block; width:100%; height:900px; border:0; background:var(--paper); }
+  .note { max-width:1600px; margin:0 auto; padding:0 24px 28px; color:var(--muted); font-size:12px; line-height:1.6; }
+  @media (max-width:1000px) { .comparison { grid-template-columns:1fr; } iframe { height:800px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">Preview only · main app unchanged</div>
+  <h1>Menu Paris font comparison</h1>
+  <p>Left: the current website. Right: a Menu Paris-inspired decorative serif treatment on headings and café names. Body text, layout, content, and data stay unchanged. The source lettering is custom artwork, so this is a close approximation rather than an extracted font.</p>
+</header>
+<main class="comparison">
+  <section class="panel">
+    <div class="panel-label">Current website</div>
+    <iframe src="index.html" title="Current website"></iframe>
+  </section>
+  <section class="panel">
+    <div class="panel-label">Menu Paris-inspired font preview</div>
+    <iframe srcdoc="&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;UTF-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+&lt;meta name=&quot;description&quot; content=&quot;An interactive guide to traditional and modern coffee shops in Paris, organized by arrondissement.&quot;&gt;
+&lt;title&gt;Paris Café Menu — Old Soul, New Roast&lt;/title&gt;
+&lt;style&gt;
+:root {
+  --espresso: #24211d;
+  --coffee: #c43b24;
+  --caramel: #c43b24;
+  --caramel-dark: #a92f1d;
+  --cream: #f7f0df;
+  --paper: #fffaf0;
+  --sage: #a92f1d;
+  --sage-soft: #f4dfd2;
+  --gold: #c49a6c;
+  --line: #d9b9a5;
+  --muted: #6f5b4f;
+  --serif: &quot;Rockwell&quot;, &quot;Courier New&quot;, Courier, Georgia, serif;
+  --sans: &quot;Courier New&quot;, Courier, monospace;
+  --shadow: 0 8px 24px rgba(36, 33, 29, .10);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--espresso);
+  background:
+    radial-gradient(circle at 8% 4%, rgba(213,165,93,.16), transparent 27rem),
+    radial-gradient(circle at 95% 20%, rgba(66,107,88,.10), transparent 25rem),
+    var(--cream);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;
+  line-height: 1.5;
+}
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+button:focus-visible, input:focus-visible, [tabindex]:focus-visible, a:focus-visible {
+  outline: 3px solid rgba(189,116,69,.45);
+  outline-offset: 3px;
+}
+a { color: inherit; }
+.skip-link {
+  position: absolute;
+  left: 16px;
+  top: -60px;
+  z-index: 100;
+  background: var(--espresso);
+  color: white;
+  padding: 10px 15px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 800;
+}
+.skip-link:focus { top: 12px; }
+.header {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 34px 24px 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+}
+.eyebrow {
+  color: var(--caramel-dark);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+h1, h2, h3, p { margin-top: 0; }
+h1, h2, h3 { font-family: Georgia, &quot;Times New Roman&quot;, serif; }
+h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.02;
+  letter-spacing: -.045em;
+  margin-bottom: 12px;
+}
+h1 em { color: var(--caramel); font-weight: 400; }
+.header p { color: var(--muted); max-width: 590px; margin-bottom: 0; font-size: 14px; }
+.paris-caricature { width: min(100%, 560px); margin: 0 0 12px; color: var(--caramel-dark); }
+.paris-caricature svg { display: block; width: 100%; height: auto; }
+.paris-caricature .ink { stroke: var(--espresso); }
+.paris-caricature .accent { stroke: var(--caramel); }
+.paris-caricature .detail { stroke: var(--muted); }
+.paris-caricature .paper { fill: var(--paper); }
+.paris-caricature .soft { fill: #f4dfd2; }
+.paris-caricature .opening { fill: var(--cream); }
+.paris-caricature .flag-red { fill: var(--caramel); stroke: var(--caramel); }
+.paris-caricature .flag-dark { fill: var(--espresso); stroke: var(--espresso); }
+.paris-caricature .paris-word { font-family: var(--serif); fill: var(--caramel-dark); stroke: none; }
+.header-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; justify-content: flex-end; }
+.btn {
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--coffee);
+  border-radius: 999px;
+  padding: 9px 14px;
+  font-size: 12px;
+  font-weight: 700;
+  transition: transform .15s, background .15s, border-color .15s;
+}
+.btn:hover { transform: translateY(-1px); border-color: var(--caramel); background: #fff8ef; }
+.btn:disabled { opacity: .55; cursor: not-allowed; transform: none; }
+.btn.primary { background: var(--espresso); color: #fff9f0; border-color: var(--espresso); }
+.btn.primary:hover { background: var(--coffee); }
+.lang-toggle { display: flex; padding: 3px; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); }
+.lang-btn { border: 0; background: transparent; color: var(--muted); border-radius: 999px; padding: 6px 10px; font-size: 11px; font-weight: 800; }
+.lang-btn.active { background: var(--espresso); color: white; }
+.layout {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 24px 26px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 350px;
+  gap: 22px;
+  align-items: start;
+}
+.panel, .info-card, .source-card {
+  background: rgba(255,253,249,.94);
+  border: 1px solid rgba(233,222,210,.9);
+  border-radius: 20px;
+  box-shadow: 0 12px 35px rgba(70, 45, 22, .06);
+}
+.map-panel { padding: 20px; min-width: 0; }
+.toolbar { display: flex; gap: 10px; align-items: center; }
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  min-width: 0;
+  background: #f8f2ea;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  padding: 0 12px;
+}
+.search-box:focus-within { border-color: var(--caramel); background: white; }
+.search-box span { color: var(--caramel); font-size: 21px; }
+.search-box input { width: 100%; border: 0; outline: 0; background: transparent; padding: 11px 0; color: var(--espresso); font-size: 13px; }
+.search-box input::placeholder { color: #a18e7e; }
+.filter-row { display: flex; gap: 7px; flex-wrap: wrap; margin: 15px 0 20px; }
+.chip {
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--muted);
+  border-radius: 999px;
+  padding: 6px 11px;
+  font-size: 11px;
+  font-weight: 700;
+  transition: all .15s;
+}
+.chip:hover { border-color: var(--caramel); color: var(--caramel-dark); }
+.chip.active { background: var(--sage); border-color: var(--sage); color: white; }
+.map-heading { display: flex; justify-content: space-between; align-items: start; gap: 12px; margin-bottom: 8px; }
+.map-heading h2 { font-size: 21px; margin-bottom: 3px; letter-spacing: -.02em; }
+.map-heading p { color: var(--muted); font-size: 12px; margin-bottom: 0; }
+.count-pill { white-space: nowrap; color: var(--sage); background: var(--sage-soft); border-radius: 999px; padding: 5px 9px; font-size: 11px; font-weight: 800; }
+.legend { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 12px 0 2px; color: var(--muted); font-size: 10px; }
+.legend-item { display: inline-flex; align-items: center; gap: 4px; }
+.legend-swatch { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+.map-wrap { margin: 0 -5px; }
+svg.paris-map { display: block; width: 100%; max-width: 650px; height: auto; margin: 0 auto; overflow: visible; }
+.map-panel { border-color: var(--caramel); }
+.arr-hex { cursor: pointer; outline: none; }
+.arr-hex path { stroke: var(--caramel); stroke-width: 1.5; transition: filter .18s, stroke-width .18s, fill .18s; }
+.arr-hex:hover path, .arr-hex:focus path { fill: #f4dfd2; filter: brightness(1.04) drop-shadow(0 0 6px rgba(196,59,36,.35)); stroke-width: 2.5; }
+.arr-hex.active path { fill: var(--caramel-dark); stroke: var(--caramel-dark); stroke-width: 2.5; filter: drop-shadow(0 0 7px rgba(143,29,44,.35)); }
+.arr-num { font-family: var(--sans); font-weight: 800; font-size: 14px; fill: #2b1718; text-anchor: middle; dominant-baseline: middle; pointer-events: none; }
+.arr-sub { font-family: var(--sans); font-size: 8px; font-weight: 700; fill: rgba(43,23,24,.72); text-anchor: middle; dominant-baseline: middle; pointer-events: none; }
+.arr-sub-badge { fill: rgba(255,249,240,.65); }
+.arr-icon { font-size: 11px; text-anchor: middle; dominant-baseline: middle; pointer-events: none; }
+.arr-count-badge { fill: var(--caramel-dark); stroke: #fff9f0; stroke-width: 1.5; }
+.arr-count { font-family: var(--sans); font-size: 9px; font-weight: 800; fill: #fff9f0; text-anchor: middle; dominant-baseline: middle; pointer-events: none; }
+.arr-hex.active .arr-num, .arr-hex.active .arr-sub, .arr-hex.active .arr-icon { fill: #fff9f0; }
+.arr-hex.active .arr-sub-badge { fill: rgba(43,23,24,.28); }
+.arr-hex.active .arr-count-badge { fill: #fff9f0; stroke: var(--caramel-dark); }
+.arr-hex.active .arr-count { fill: var(--caramel-dark); }
+.seine-bg { fill: none; stroke: #ead4d4; stroke-width: 5; opacity: .45; stroke-linecap: round; }
+.seine { fill: none; stroke: var(--caramel); stroke-width: 2; opacity: .65; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 6,3; }
+.seine-label { font-family: var(--serif); font-size: 10px; fill: var(--caramel-dark); font-style: italic; font-weight: 700; paint-order: stroke; stroke: #fff9f0; stroke-width: 3px; stroke-linejoin: round; }
+.map-action-row { display: flex; justify-content: center; margin: 12px 0 8px; }
+.map-action-row .btn { min-width: 220px; }
+.map-hint { color: var(--muted); font-size: 11px; text-align: center; margin: 2px 0 0; }
+.info-panel { position: sticky; top: 16px; display: grid; gap: 12px; }
+.info-card { padding: 20px; min-height: 300px; }
+.placeholder { text-align: center; padding: 30px 8px 18px; }
+.placeholder-icon { width: 64px; height: 64px; border-radius: 20px; background: #f4e5d5; display: grid; place-items: center; margin: 0 auto 16px; font-size: 31px; transform: rotate(-5deg); }
+.placeholder h3 { font-size: 23px; margin-bottom: 8px; }
+.placeholder p { color: var(--muted); font-size: 13px; line-height: 1.65; }
+.placeholder .btn { margin-top: 8px; }
+.info-header { display: flex; gap: 11px; align-items: center; padding-bottom: 14px; border-bottom: 1px solid var(--line); margin-bottom: 13px; }
+.num-badge { width: 47px; height: 47px; border-radius: 14px; color: var(--espresso); display: grid; place-items: center; flex-shrink: 0; font-weight: 900; font-size: 16px; background: #f0d4b8; }
+.info-title h3 { font-size: 19px; margin-bottom: 2px; }
+.info-title .dist { color: var(--muted); font-size: 12px; }
+.info-meta { color: var(--sage); font-size: 11px; font-weight: 700; margin-bottom: 12px; }
+.info-menu-action { margin: 4px 0 14px; }
+.spot-list { list-style: none; padding: 0; margin: 0 0 14px; display: grid; gap: 7px; max-height: 410px; overflow: auto; }
+.spot-item { width: 100%; text-align: left; border: 1px solid #f0e5da; background: #fffaf4; border-radius: 11px; padding: 10px; color: var(--espresso); transition: background .15s, border-color .15s, transform .15s; }
+.spot-item:hover { background: #f8ecdf; border-color: var(--caramel); transform: translateX(2px); }
+.spot-name { display: flex; justify-content: space-between; gap: 8px; font-size: 12px; font-weight: 800; margin-bottom: 4px; }
+.spot-name span:last-child { color: var(--caramel); }
+.spot-meta { display: flex; gap: 5px; flex-wrap: wrap; align-items: center; }
+.tag { display: inline-flex; align-items: center; border-radius: 999px; padding: 2px 7px; font-size: 9px; font-weight: 800; line-height: 1.4; }
+.tag.historic { color: #82512f; background: #f5e3ce; }
+.tag.modern { color: #315b49; background: #e2eee5; }
+.tag.neutral { color: var(--muted); background: #f1ebe4; }
+.tip-box { background: var(--sage-soft); border-left: 3px solid var(--sage); border-radius: 7px; padding: 10px 11px; font-size: 11px; color: #385548; line-height: 1.55; }
+.empty-state { text-align: center; padding: 25px 5px; color: var(--muted); font-size: 13px; }
+.empty-state strong { display: block; color: var(--espresso); font-family: var(--serif); font-size: 19px; margin-bottom: 7px; }
+.source-card { padding: 14px 16px; font-size: 11px; color: var(--muted); line-height: 1.55; }
+.source-card strong { color: var(--coffee); }
+.guide-section, .cafes-section { max-width: 1180px; margin: 0 auto 26px; padding: 0 24px; }
+.guide-section { padding-top: 4px; }
+.section-heading { display: flex; justify-content: space-between; align-items: end; gap: 15px; margin-bottom: 14px; }
+.section-heading h2 { font-size: 25px; letter-spacing: -.025em; margin-bottom: 3px; }
+.section-heading p { color: var(--muted); font-size: 12px; margin-bottom: 0; }
+.guide-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.guide-card { border-radius: 17px; padding: 20px; display: flex; justify-content: space-between; gap: 15px; align-items: center; border: 1px solid var(--line); }
+.guide-card.historic { background: #f5e7d7; }
+.guide-card.modern { background: #e5eee7; }
+.guide-card h3 { font-size: 20px; margin-bottom: 5px; }
+.guide-card p { color: var(--muted); font-size: 12px; margin-bottom: 0; max-width: 360px; }
+.guide-icon { font-size: 35px; flex-shrink: 0; }
+.cafes-section { padding-bottom: 10px; }
+.cafe-grid {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  padding-bottom: 8px;
+}
+.cafe-grid::-webkit-scrollbar { display: none; }
+.cafe-card {
+  flex: 0 0 calc(20% - 8px);
+  scroll-snap-align: start;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 11px;
+  cursor: pointer;
+  transition: transform .16s, box-shadow .16s, border-color .16s;
+  min-width: 0;
+}
+.cafe-card:hover { transform: translateY(-2px); box-shadow: 0 7px 18px rgba(70, 45, 22, .09); border-color: #d9b99c; }
+.cafe-card-top { display: flex; justify-content: space-between; gap: 7px; align-items: start; margin-bottom: 7px; }
+.cafe-card h3 { font-size: 15px; line-height: 1.15; margin-bottom: 0; }
+.cafe-card .spot-meta { margin-bottom: 7px; }
+.cafe-card .tag { padding: 2px 5px; font-size: 8px; }
+.price { color: var(--caramel-dark); font-size: 10px; font-weight: 800; white-space: nowrap; }
+.cafe-card-bottom { display: flex; justify-content: space-between; align-items: center; gap: 7px; color: var(--muted); font-size: 9px; }
+.cafe-card-bottom .arrow { color: var(--caramel); font-size: 13px; white-space: nowrap; }
+.cafe-grid &gt; .empty-state { flex: 0 0 100%; }
+.carousel-controls { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 8px; }
+.carousel-controls[hidden] { display: none; }
+.carousel-arrow {
+  width: 36px;
+  height: 30px;
+  border: 1px solid var(--caramel);
+  border-radius: 0;
+  background: var(--paper);
+  color: var(--caramel-dark);
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+}
+.carousel-arrow:hover:not(:disabled), .carousel-arrow:focus-visible { background: #f4dfd2; }
+.carousel-arrow:disabled { opacity: .35; cursor: default; }
+.carousel-status { color: var(--muted); font-size: 11px; font-weight: 700; text-align: center; }
+.distance { color: var(--sage); font-weight: 800; }
+.footer { max-width: 1180px; margin: 0 auto; padding: 4px 24px 28px; color: var(--muted); font-size: 11px; display: flex; justify-content: space-between; gap: 15px; }
+.footer a { color: var(--caramel-dark); }
+.modal-backdrop { position: fixed; inset: 0; z-index: 20; background: rgba(45,27,22,.48); backdrop-filter: blur(5px); display: none; align-items: center; justify-content: center; padding: 20px; }
+.modal-backdrop.open { display: flex; }
+.modal { position: relative; width: min(100%, 600px); max-height: 90vh; overflow: auto; background: var(--paper); border-radius: 22px; padding: 27px; box-shadow: 0 25px 70px rgba(45,27,22,.25); }
+.modal-close { position: absolute; right: 15px; top: 13px; border: 0; background: #f3e9de; color: var(--coffee); width: 30px; height: 30px; border-radius: 50%; font-size: 20px; line-height: 1; }
+.modal h2 { font-size: 30px; line-height: 1.1; margin: 8px 35px 8px 0; }
+.modal .modal-neighbourhood { color: var(--muted); font-size: 13px; margin-bottom: 18px; }
+.modal .specialty-large { font-size: 14px; line-height: 1.6; color: var(--coffee); background: #f8f0e7; border-radius: 12px; padding: 13px; margin-bottom: 17px; }
+.detail-row { display: flex; gap: 9px; font-size: 12px; margin: 10px 0; color: var(--muted); }
+.detail-row strong { color: var(--espresso); min-width: 75px; }
+.modal-tags { display: flex; flex-wrap: wrap; gap: 5px; margin: 16px 0; }
+.modal-actions { display: flex; gap: 9px; flex-wrap: wrap; margin-top: 21px; }
+.modal-actions a { text-decoration: none; }
+.source-note { color: var(--muted); font-size: 10px; margin-top: 15px; }
+.toast { position: fixed; left: 50%; bottom: 22px; transform: translate(-50%, 20px); opacity: 0; pointer-events: none; z-index: 30; background: var(--espresso); color: #fff9f0; border-radius: 999px; padding: 10px 17px; font-size: 12px; max-width: 90vw; text-align: center; transition: all .2s; }
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+.district-select, .sort-control {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 700;
+}
+.district-select select, .sort-control select {
+  min-height: 40px;
+  max-width: 190px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--paper);
+  color: var(--espresso);
+  padding: 7px 9px;
+  font-size: 12px;
+}
+.district-picker { margin: 13px 0 0; }
+.filter-meta { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin: 10px 0 0; }
+.coverage-note { color: var(--sage); font-size: 11px; font-weight: 700; }
+.clear-btn { padding: 6px 11px; font-size: 11px; }
+.chip-count { opacity: .72; margin-left: 3px; font-size: 9px; }
+.guide-card { align-items: flex-start; }
+.guide-action-wrap { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; flex-shrink: 0; }
+.guide-count { display: block; color: var(--coffee); font-size: 11px; font-weight: 800; margin-top: 8px; }
+.guide-action { white-space: nowrap; }
+/* Red-and-white French café menu theme */
+body {
+  background:
+    radial-gradient(circle at 8% 4%, rgba(180,35,47,.09), transparent 27rem),
+    radial-gradient(circle at 95% 20%, rgba(180,35,47,.06), transparent 25rem),
+    #ffffff;
+}
+.header { border-bottom: 3px double var(--caramel); padding-bottom: 20px; }
+.eyebrow, h1 em { color: var(--caramel-dark); }
+.panel, .info-card, .source-card {
+  background: #fff9f0;
+  border: 1px solid #e7c8c8;
+  border-radius: 12px;
+  box-shadow: 0 10px 28px rgba(90,20,30,.07);
+}
+.btn { border-radius: 7px; }
+.btn.primary, .chip.active, .lang-btn.active { background: var(--caramel-dark); border-color: var(--caramel-dark); }
+.btn:hover { border-color: var(--caramel); background: #fff5f5; }
+.count-pill { background: var(--sage-soft); color: var(--caramel-dark); }
+.tag.historic { color: #7d1723; background: #f3dfe0; }
+.tag.modern { color: #8f1d2c; background: #f8e7e7; }
+.tag.neutral { color: var(--muted); background: #f7eeee; }
+.guide-card.historic { background: #f8e7e7; border-color: #e5c2c2; }
+.guide-card.modern { background: #ffffff; }
+.modal-backdrop { z-index: 40; }
+.modal { background: #fff9f0; border-top: 3px double var(--caramel-dark); border-radius: 5px; }
+.modal .specialty-large { background: #fff5f5; border-left: 3px solid var(--caramel); border-radius: 0; }
+.modal-kicker { color: var(--caramel-dark); font-size: 10px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+.cafe-detail-page h2 { color: var(--caramel-dark); font-size: clamp(32px,5vw,42px); }
+.cafe-detail-page .specialty-large { font-size: 16px; }
+.cafe-detail-page .detail-row { border-bottom: 1px solid var(--line); padding-bottom: 8px; }
+.toast { z-index: 50; background: var(--caramel-dark); }
+
+.menu-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 25;
+  display: none;
+  align-items: flex-start;
+  justify-content: center;
+  overflow: auto;
+  padding: 28px 18px;
+  background: rgba(43,23,24,.58);
+  backdrop-filter: blur(6px);
+}
+.menu-backdrop.open { display: flex; }
+.menu-page {
+  position: relative;
+  width: min(100%, 760px);
+  background: #fff9f0;
+  border: 1px solid var(--caramel);
+  border-top: 3px double var(--caramel-dark);
+  border-radius: 4px;
+  box-shadow: 0 25px 70px rgba(43,23,24,.28);
+  padding: 32px 42px 28px;
+  text-align: center;
+}
+.menu-close {
+  position: absolute;
+  right: 15px;
+  top: 13px;
+  width: 34px;
+  height: 34px;
+  border: 1px solid #e5c2c2;
+  border-radius: 50%;
+  background: #fff5f5;
+  color: var(--caramel-dark);
+  font-size: 22px;
+  line-height: 1;
+}
+.menu-kicker { color: var(--caramel-dark); font-size: 11px; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; }
+.menu-page &gt; h2 { margin: 8px 35px 6px; font-size: clamp(30px,5vw,42px); line-height: 1.05; }
+.menu-page &gt; p { color: var(--muted); font-size: 13px; margin-bottom: 0; }
+.menu-rule { width: 90px; margin: 17px auto 0; border-top: 1px solid var(--caramel); }
+#menuContent { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line); text-align: left; }
+.menu-district { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.menu-district h3 { margin: 0; font-size: 24px; }
+.menu-district span { color: var(--caramel-dark); font-size: 12px; font-weight: 800; white-space: nowrap; }
+.menu-neighbourhood { color: var(--muted); font-size: 12px; margin: 4px 0 0; }
+.menu-list { display: grid; margin-top: 12px; }
+.menu-item {
+  display: block;
+  width: 100%;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: transparent;
+  color: var(--espresso);
+  padding: 12px 4px;
+  text-align: left;
+}
+.menu-item:hover, .menu-item:focus-visible { background: #fff5f5; }
+.menu-item-head { display: flex; align-items: baseline; gap: 8px; }
+.menu-item-name { font-family: Georgia, &quot;Times New Roman&quot;, serif; font-size: 21px; font-weight: 700; }
+.menu-dots { flex: 1; min-width: 15px; border-bottom: 1px dotted var(--caramel); opacity: .55; }
+.menu-price { color: var(--caramel-dark); font-size: 13px; font-weight: 800; white-space: nowrap; }
+.menu-categories { display: flex; flex-wrap: wrap; gap: 5px; }
+.menu-item-action { display: inline-block; color: var(--caramel-dark); font-size: 11px; font-weight: 800; margin-top: 10px; }
+.menu-empty { padding: 24px 5px; text-align: center; color: var(--muted); }
+.menu-empty strong { display: block; color: var(--espresso); font-family: var(--serif); font-size: 22px; margin-bottom: 7px; }
+.menu-footnote { color: var(--muted); font-size: 11px; text-align: center; margin: 18px 0 0; }
+
+/* Café Petibon-inspired menu theme: cream paper, red-orange ink, charcoal type */
+body {
+  background: var(--cream);
+  color: var(--espresso);
+  font-family: var(--sans);
+}
+h1, h2, h3 { font-family: var(--serif); font-weight: 700; }
+h1 { letter-spacing: -.02em; }
+h1 em { color: var(--caramel); font-style: italic; font-weight: 400; }
+.eyebrow, .menu-kicker, .modal-kicker {
+  font-size: 10px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
+.header { border-bottom: 3px double var(--caramel); }
+.panel, .info-card, .source-card {
+  background: var(--paper);
+  border: 1px solid var(--caramel);
+  border-radius: 0;
+  box-shadow: var(--shadow);
+}
+.map-panel { border: 3px double var(--caramel-dark); }
+.btn, .chip, .count-pill, .tag {
+  border-radius: 0;
+}
+.btn {
+  padding: 9px 13px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.btn.primary, .chip.active, .lang-btn.active { background: var(--caramel-dark); border-color: var(--caramel-dark); }
+.btn:hover { background: #f4dfd2; border-color: var(--caramel); }
+.chip { letter-spacing: .05em; text-transform: uppercase; }
+.tag { letter-spacing: .04em; text-transform: uppercase; }
+.guide-card { border-radius: 0; }
+.guide-card.historic { background: #f4dfd2; border-color: var(--caramel); }
+.guide-card.modern { background: var(--paper); border-color: var(--line); }
+.menu-backdrop, .modal-backdrop { background: rgba(36,33,29,.62); }
+.menu-page, .modal {
+  background: var(--paper);
+  border: 3px double var(--caramel-dark);
+  border-radius: 0;
+  box-shadow: 0 14px 36px rgba(36,33,29,.16);
+}
+.menu-page &gt; h2, .cafe-detail-page h2, .menu-district h3 { color: var(--caramel); font-weight: 700; }
+.menu-district h3 { text-transform: uppercase; }
+.section-heading h2, .map-heading h2 { color: var(--caramel-dark); }
+.cafe-card h3 { color: var(--caramel-dark); }
+.menu-item-name { font-family: var(--sans); font-weight: 400; }
+.menu-item:hover, .menu-item:focus-visible { background: #f4dfd2; }
+.menu-dots { border-bottom: 1px dotted var(--caramel); }
+.modal .specialty-large { background: #f4dfd2; }
+.tag.historic { color: var(--caramel-dark); background: #f4dfd2; }
+.tag.modern { color: var(--caramel); background: #f8e7d7; }
+.tag.neutral { color: var(--muted); background: #f1e5d8; }
+.guide-card p { color: var(--espresso); font-size: 14px; line-height: 1.6; font-weight: 600; }
+.tip-box { background: var(--paper); color: var(--espresso); font-size: 13px; font-weight: 600; line-height: 1.6; }
+.arr-num, .arr-sub { fill: var(--espresso); }
+.arr-hex.active .arr-num, .arr-hex.active .arr-sub, .arr-hex.active .arr-icon { fill: #fff9f0; }
+.footer a { color: var(--caramel-dark); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
+}
+@media (max-width: 950px) {
+  .layout { grid-template-columns: minmax(0, 1fr) 310px; }
+  .cafe-card { flex-basis: calc(33.333333% - 6.666667px); }
+}
+@media (max-width: 720px) {
+  .header { padding: 25px 18px 18px; align-items: start; flex-direction: column; }
+  .header-actions { justify-content: start; }
+  .layout { grid-template-columns: 1fr; padding: 0 18px 22px; }
+  .info-panel { position: static; }
+  .map-panel { padding: 15px; }
+  .guide-section, .cafes-section { padding-left: 18px; padding-right: 18px; }
+  .guide-grid { grid-template-columns: 1fr; }
+  .cafe-card { flex-basis: calc(50% - 5px); }
+  .footer { padding-left: 18px; padding-right: 18px; flex-direction: column; }
+}
+@media (max-width: 480px) {
+  .menu-backdrop { padding: 12px 8px; }
+  .menu-page { padding: 27px 18px 22px; }
+  .menu-item-name { font-size: 19px; }
+  .cafe-card { flex-basis: 100%; }
+  .toolbar { align-items: stretch; flex-direction: column; }
+  .toolbar .btn { align-self: flex-start; }
+  .map-heading { flex-direction: column; }
+  .guide-card { padding: 16px; }
+}
+&lt;/style&gt;
+&lt;style&gt;
+  /* Preview-only approximation of the custom Menu Paris lettering. */
+  @import url(&#x27;https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&amp;display=swap&#x27;);
+  :root { --serif: &quot;Playfair Display&quot;, &quot;Bodoni MT&quot;, Didot, Georgia, serif; }
+  h1, h2, h3, .menu-item-name, .cafe-card h3, .paris-caricature .paris-word {
+    font-family: var(--serif);
+  }
+  h1 { font-weight: 900; }
+  h1 em { font-weight: 700; }
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;a class=&quot;skip-link&quot; href=&quot;#mainContent&quot;&gt;Skip to café results&lt;/a&gt;
+&lt;header class=&quot;header&quot;&gt;
+  &lt;div&gt;
+    &lt;div class=&quot;eyebrow&quot; id=&quot;eyebrow&quot;&gt;PARIS · CAFÉ MENU&lt;/div&gt;
+    &lt;h1 id=&quot;pageTitle&quot;&gt;Paris &lt;em&gt;Café Menu.&lt;/em&gt;&lt;/h1&gt;
+    &lt;div class=&quot;paris-caricature&quot;&gt;
+      &lt;svg viewBox=&quot;0 0 960 300&quot; role=&quot;img&quot; aria-label=&quot;Detailed Paris caricature&quot;&gt;
+        &lt;title&gt;Paris landmarks&lt;/title&gt;
+        &lt;g fill=&quot;none&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;&gt;
+          &lt;g class=&quot;ink&quot;&gt;
+            &lt;path class=&quot;paper&quot; d=&quot;M50 62Q50 48 66 48Q74 30 94 36Q110 20 128 36Q148 36 154 52Q154 64 138 64H66Q50 64 50 62Z&quot; /&gt;
+            &lt;path class=&quot;paper&quot; d=&quot;M790 62Q790 48 806 48Q814 30 834 36Q850 20 868 36Q888 36 894 52Q894 64 878 64H806Q790 64 790 62Z&quot; /&gt;
+            &lt;path d=&quot;M175 82Q183 74 191 82Q199 74 207 82 M720 88Q728 80 736 88Q744 80 752 88&quot; /&gt;
+          &lt;/g&gt;
+          &lt;path class=&quot;soft accent&quot; d=&quot;M20 260H940V274H20Z&quot; /&gt;
+
+          &lt;g class=&quot;ink&quot;&gt;
+            &lt;path class=&quot;paper&quot; d=&quot;M55 255V155H155V255Z M65 140H145V155H65Z M75 130H135V140H75Z&quot; /&gt;
+            &lt;path d=&quot;M55 155L65 140H145L155 155 M55 175H155 M55 235H155 M70 155V255 M90 155V255 M130 155V255 M150 155V255&quot; /&gt;
+            &lt;path class=&quot;opening&quot; d=&quot;M82 255V207Q110 172 138 207V255Z&quot; /&gt;
+            &lt;path d=&quot;M82 207Q110 172 138 207 M70 185H90 M130 185H150 M70 215H82 M138 215H150 M70 245H82 M138 245H150&quot; /&gt;
+            &lt;path d=&quot;M65 140V130H145V140 M75 130V122H135V130&quot; /&gt;
+          &lt;/g&gt;
+
+          &lt;g class=&quot;ink&quot;&gt;
+            &lt;path class=&quot;paper&quot; d=&quot;M200 255V185H335V255Z M200 185L220 165H315L335 185Z&quot; /&gt;
+            &lt;path d=&quot;M200 255H335 M200 245H335 M200 252H335 M215 185V255 M320 185V255&quot; /&gt;
+            &lt;path class=&quot;paper&quot; d=&quot;M245 165V145Q245 115 270 105Q295 115 295 145V165Z&quot; /&gt;
+            &lt;path class=&quot;accent&quot; d=&quot;M245 145Q270 125 295 145 M270 105V88 M262 96H278&quot; /&gt;
+            &lt;path class=&quot;paper&quot; d=&quot;M215 165V150Q215 135 230 130Q245 135 245 150V165Z M295 165V150Q295 135 310 130Q325 135 325 150V165Z&quot; /&gt;
+            &lt;path d=&quot;M215 150Q230 140 245 150 M295 150Q310 140 325 150&quot; /&gt;
+            &lt;path class=&quot;paper&quot; d=&quot;M260 110V75H285V110Z M262 75L272 60L283 75Z&quot; /&gt;
+            &lt;path d=&quot;M272 60V48 M265 54H279&quot; /&gt;
+            &lt;path class=&quot;opening&quot; d=&quot;M225 255V220Q235 205 245 220V255Z M285 255V220Q295 205 305 220V255Z&quot; /&gt;
+            &lt;circle cx=&quot;270&quot; cy=&quot;190&quot; r=&quot;14&quot; /&gt;
+            &lt;path d=&quot;M270 176V204 M256 190H284 M260 180L280 200 M280 180L260 200&quot; /&gt;
+            &lt;path d=&quot;M210 205H225 M315 205H330 M210 225H225 M315 225H330&quot; /&gt;
+          &lt;/g&gt;
+
+          &lt;g class=&quot;accent&quot;&gt;
+            &lt;path d=&quot;M480 35C465 90 445 170 420 255 M480 35C495 90 515 170 540 255&quot; /&gt;
+            &lt;path class=&quot;detail&quot; d=&quot;M480 45C470 100 455 170 438 255 M480 45C490 100 505 170 522 255&quot; /&gt;
+            &lt;path d=&quot;M480 35V15 M474 25H486 M455 90H505 M442 155H518 M425 215H535 M410 255H550&quot; /&gt;
+            &lt;path d=&quot;M438 255Q480 195 522 255 M455 155Q480 125 505 155 M465 90Q480 75 495 90&quot; /&gt;
+            &lt;path d=&quot;M460 100L500 145 M500 100L460 145 M450 165L510 210 M510 165L450 210 M435 220L525 250 M525 220L435 250&quot; /&gt;
+            &lt;path class=&quot;detail&quot; d=&quot;M470 55L490 80 M490 55L470 80 M455 115L495 150 M495 115L455 150 M445 180L515 215 M515 180L445 215 M480 45V255&quot; /&gt;
+          &lt;/g&gt;
+
+          &lt;g class=&quot;ink&quot;&gt;
+            &lt;path class=&quot;paper&quot; d=&quot;M600 255V165H730V255Z M600 115H640V255H600Z M690 115H730V255H690Z&quot; /&gt;
+            &lt;path d=&quot;M600 115L620 90L640 115 M690 115L710 90L730 115 M640 165L665 135L690 165&quot; /&gt;
+            &lt;path d=&quot;M600 165H730 M600 180H730 M600 210H730 M600 235H730 M620 115V255 M710 115V255&quot; /&gt;
+            &lt;path class=&quot;opening&quot; d=&quot;M650 255V225Q665 205 680 225V255Z&quot; /&gt;
+            &lt;circle cx=&quot;665&quot; cy=&quot;190&quot; r=&quot;18&quot; /&gt;
+            &lt;path d=&quot;M665 172V208 M647 190H683 M652 177L678 203 M678 177L652 203&quot; /&gt;
+            &lt;path class=&quot;opening&quot; d=&quot;M610 145V170Q620 155 630 170V145Z M700 145V170Q710 155 720 170V145Z&quot; /&gt;
+            &lt;path d=&quot;M610 195V215 M630 195V215 M700 195V215 M720 195V215&quot; /&gt;
+          &lt;/g&gt;
+
+          &lt;g class=&quot;ink&quot;&gt;
+            &lt;path class=&quot;paper&quot; d=&quot;M770 255V170H920V255Z M760 170L785 145H905L930 170Z M820 170V140H875V170Z M815 140L847 115L880 140Z&quot; /&gt;
+            &lt;path d=&quot;M770 190H920 M770 220H920 M770 245H920 M785 170V255 M805 170V255 M825 170V255 M865 170V255 M885 170V255 M905 170V255&quot; /&gt;
+            &lt;path class=&quot;opening&quot; d=&quot;M835 255V225Q847 210 859 225V255Z&quot; /&gt;
+            &lt;path d=&quot;M790 200H800V215H790Z M810 200H820V215H810Z M870 200H880V215H870Z M890 200H900V215H890Z&quot; /&gt;
+            &lt;path d=&quot;M847 115V85&quot; /&gt;
+            &lt;path class=&quot;paper&quot; d=&quot;M847 85H885V105H847Z&quot; /&gt;
+            &lt;path d=&quot;M847 85V105 M885 85V105&quot; /&gt;
+          &lt;/g&gt;
+          &lt;path class=&quot;flag-red&quot; d=&quot;M847 85H857V105H847Z M867 85H885V105H867Z&quot; /&gt;
+          &lt;path class=&quot;flag-dark&quot; d=&quot;M857 85H867V105H857Z&quot; /&gt;
+
+          &lt;g class=&quot;ink&quot;&gt;
+            &lt;path d=&quot;M180 260V235 M365 260V230 M565 260V235 M745 260V230 M935 260V235&quot; /&gt;
+            &lt;circle class=&quot;soft&quot; cx=&quot;175&quot; cy=&quot;220&quot; r=&quot;18&quot; /&gt;
+            &lt;circle class=&quot;soft&quot; cx=&quot;190&quot; cy=&quot;215&quot; r=&quot;20&quot; /&gt;
+            &lt;circle class=&quot;soft&quot; cx=&quot;185&quot; cy=&quot;235&quot; r=&quot;20&quot; /&gt;
+            &lt;circle class=&quot;soft&quot; cx=&quot;360&quot; cy=&quot;215&quot; r=&quot;18&quot; /&gt;
+            &lt;circle class=&quot;soft&quot; cx=&quot;375&quot; cy=&quot;210&quot; r=&quot;20&quot; /&gt;
+            &lt;circle class=&quot;soft&quot; cx=&quot;370&quot; cy=&quot;232&quot; r=&quot;20&quot; /&gt;
+            &lt;circle class=&quot;soft&quot; cx=&quot;560&quot; cy=&quot;220&quot; r=&quot;18&quot; /&gt;
+            &lt;circle class=&quot;soft&quot; cx=&quot;575&quot; cy=&quot;215&quot; r=&quot;20&quot; /&gt;
+            &lt;circle class=&quot;soft&quot; cx=&quot;570&quot; cy=&quot;235&quot; r=&quot;20&quot; /&gt;
+            &lt;circle class=&quot;soft&quot; cx=&quot;740&quot; cy=&quot;215&quot; r=&quot;18&quot; /&gt;
+            &lt;circle class=&quot;soft&quot; cx=&quot;755&quot; cy=&quot;210&quot; r=&quot;20&quot; /&gt;
+            &lt;circle class=&quot;soft&quot; cx=&quot;750&quot; cy=&quot;232&quot; r=&quot;20&quot; /&gt;
+            &lt;circle class=&quot;soft&quot; cx=&quot;930&quot; cy=&quot;220&quot; r=&quot;18&quot; /&gt;
+            &lt;circle class=&quot;soft&quot; cx=&quot;945&quot; cy=&quot;215&quot; r=&quot;20&quot; /&gt;
+            &lt;circle class=&quot;soft&quot; cx=&quot;940&quot; cy=&quot;235&quot; r=&quot;20&quot; /&gt;
+          &lt;/g&gt;
+          &lt;text class=&quot;paris-word&quot; x=&quot;480&quot; y=&quot;294&quot; text-anchor=&quot;middle&quot; font-size=&quot;34&quot; font-weight=&quot;700&quot; letter-spacing=&quot;10&quot;&gt;PARIS&lt;/text&gt;
+        &lt;/g&gt;
+      &lt;/svg&gt;
+    &lt;/div&gt;
+    &lt;p id=&quot;pageSubtitle&quot;&gt;A neighbourhood guide to historic Parisian institutions and the city&#x27;s newest coffee rituals.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;header-actions&quot;&gt;
+    &lt;button class=&quot;btn&quot; id=&quot;surpriseBtn&quot; type=&quot;button&quot;&gt;↝ &lt;span id=&quot;surpriseLabel&quot;&gt;Surprise me&lt;/span&gt;&lt;/button&gt;
+    &lt;div class=&quot;lang-toggle&quot; aria-label=&quot;Language&quot;&gt;
+      &lt;button class=&quot;lang-btn active&quot; id=&quot;btn-en&quot; type=&quot;button&quot; onclick=&quot;setLang(&#x27;en&#x27;)&quot;&gt;EN&lt;/button&gt;
+      &lt;button class=&quot;lang-btn&quot; id=&quot;btn-fr&quot; type=&quot;button&quot; onclick=&quot;setLang(&#x27;fr&#x27;)&quot;&gt;FR&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/header&gt;
+
+&lt;main id=&quot;mainContent&quot;&gt;
+  &lt;div class=&quot;layout&quot;&gt;
+    &lt;section class=&quot;panel map-panel&quot; aria-label=&quot;Paris café map&quot;&gt;
+      &lt;div class=&quot;toolbar&quot;&gt;
+        &lt;label class=&quot;search-box&quot;&gt;
+          &lt;span aria-hidden=&quot;true&quot;&gt;⌕&lt;/span&gt;
+          &lt;input id=&quot;searchInput&quot; type=&quot;search&quot; autocomplete=&quot;off&quot; placeholder=&quot;Search by café, neighbourhood or craving…&quot; aria-label=&quot;Search cafés&quot;&gt;
+        &lt;/label&gt;
+        &lt;button class=&quot;btn&quot; id=&quot;nearMeBtn&quot; type=&quot;button&quot;&gt;⌖ &lt;span id=&quot;nearLabel&quot;&gt;Near me&lt;/span&gt;&lt;/button&gt;
+      &lt;/div&gt;
+      &lt;label class=&quot;district-select district-picker&quot; for=&quot;districtSelect&quot;&gt;
+        &lt;span id=&quot;districtLabel&quot;&gt;Arrondissement&lt;/span&gt;
+        &lt;select id=&quot;districtSelect&quot; aria-label=&quot;Jump to arrondissement&quot;&gt;
+          &lt;option value=&quot;&quot;&gt;All districts&lt;/option&gt;
+        &lt;/select&gt;
+      &lt;/label&gt;
+      &lt;div class=&quot;filter-row&quot; id=&quot;filters&quot; aria-label=&quot;Café filters&quot;&gt;&lt;/div&gt;
+      &lt;div class=&quot;filter-meta&quot;&gt;
+        &lt;span class=&quot;coverage-note&quot; id=&quot;coverageNote&quot;&gt;&lt;/span&gt;
+        &lt;button class=&quot;btn clear-btn&quot; id=&quot;clearFiltersBtn&quot; type=&quot;button&quot; hidden&gt;Clear filters&lt;/button&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;map-heading&quot;&gt;
+        &lt;div&gt;
+          &lt;h2 id=&quot;mapTitle&quot;&gt;Explore by arrondissement&lt;/h2&gt;
+          &lt;p id=&quot;mapSubtitle&quot;&gt;Select a hex to see its coffee stops.&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;span class=&quot;count-pill&quot; id=&quot;resultCount&quot; aria-live=&quot;polite&quot;&gt;&lt;/span&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;legend&quot; id=&quot;legend&quot;&gt;&lt;/div&gt;
+      &lt;div class=&quot;map-wrap&quot;&gt;
+        &lt;svg class=&quot;paris-map&quot; viewBox=&quot;0 0 650 515&quot; id=&quot;mapSvg&quot; role=&quot;group&quot; aria-label=&quot;Hex map of Paris arrondissements&quot; aria-describedby=&quot;mapHint&quot;&gt;
+          &lt;defs&gt;
+            &lt;linearGradient id=&quot;seineGrad&quot; x1=&quot;0%&quot; y1=&quot;0%&quot; x2=&quot;100%&quot; y2=&quot;0%&quot;&gt;
+              &lt;stop offset=&quot;0%&quot; stop-color=&quot;#f3dfc8&quot;/&gt;
+              &lt;stop offset=&quot;50%&quot; stop-color=&quot;#d98a6a&quot;/&gt;
+              &lt;stop offset=&quot;100%&quot; stop-color=&quot;#f3dfc8&quot;/&gt;
+            &lt;/linearGradient&gt;
+          &lt;/defs&gt;
+          &lt;g id=&quot;hexG&quot;&gt;&lt;/g&gt;
+          &lt;path class=&quot;seine-bg&quot; d=&quot;M 42,300 C 95,296 148,288 210,280 C 258,274 292,271 328,273 C 368,275 398,267 445,260 C 492,253 555,249 638,245&quot;/&gt;
+          &lt;path class=&quot;seine&quot; d=&quot;M 42,300 C 95,296 148,288 210,280 C 258,274 292,271 328,273 C 368,275 398,267 445,260 C 492,253 555,249 638,245&quot;/&gt;
+          &lt;path id=&quot;seinePath&quot; fill=&quot;none&quot; d=&quot;M 42,300 C 95,296 148,288 210,280 C 258,274 292,271 328,273 C 368,275 398,267 445,260 C 492,253 555,249 638,245&quot;/&gt;
+          &lt;text class=&quot;seine-label&quot;&gt;&lt;textPath href=&quot;#seinePath&quot; startOffset=&quot;4%&quot;&gt;〰 la Seine&lt;/textPath&gt;&lt;/text&gt;
+        &lt;/svg&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;map-action-row&quot;&gt;&lt;button class=&quot;btn primary&quot; id=&quot;openMenuBtn&quot; type=&quot;button&quot; disabled&gt;Select an arrondissement&lt;/button&gt;&lt;/div&gt;
+      &lt;p class=&quot;map-hint&quot; id=&quot;mapHint&quot;&gt;Tip: select a hex to open the menu; use the dropdown for keyboard navigation.&lt;/p&gt;
+    &lt;/section&gt;
+
+    &lt;aside class=&quot;info-panel&quot;&gt;
+      &lt;div class=&quot;info-card&quot; id=&quot;infoCard&quot; aria-live=&quot;polite&quot;&gt;&lt;/div&gt;
+      &lt;div class=&quot;source-card&quot; id=&quot;sourceCard&quot;&gt;&lt;/div&gt;
+    &lt;/aside&gt;
+  &lt;/div&gt;
+
+  &lt;section class=&quot;guide-section&quot; aria-labelledby=&quot;guideTitle&quot;&gt;
+    &lt;div class=&quot;section-heading&quot;&gt;
+      &lt;div&gt;
+        &lt;h2 id=&quot;guideTitle&quot;&gt;Two ways to take a coffee break&lt;/h2&gt;
+        &lt;p id=&quot;guideSubtitle&quot;&gt;Follow the old rituals or try something new.&lt;/p&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;guide-grid&quot;&gt;
+      &lt;article class=&quot;guide-card historic&quot;&gt;
+        &lt;div&gt;&lt;h3 id=&quot;historicTitle&quot;&gt;The historic Paris way&lt;/h3&gt;&lt;p id=&quot;historicText&quot;&gt;Literary tables, marble tops, terraces and a century of stories.&lt;/p&gt;&lt;span class=&quot;guide-count&quot; id=&quot;historicCount&quot;&gt;&lt;/span&gt;&lt;/div&gt;
+        &lt;div class=&quot;guide-action-wrap&quot;&gt;&lt;span class=&quot;guide-icon&quot; aria-hidden=&quot;true&quot;&gt;♨&lt;/span&gt;&lt;button class=&quot;btn guide-action&quot; type=&quot;button&quot; data-guide=&quot;historic&quot; id=&quot;historicGuideBtn&quot;&gt;View all historic cafés&lt;/button&gt;&lt;/div&gt;
+      &lt;/article&gt;
+      &lt;article class=&quot;guide-card modern&quot;&gt;
+        &lt;div&gt;&lt;h3 id=&quot;modernTitle&quot;&gt;The new roast way&lt;/h3&gt;&lt;p id=&quot;modernText&quot;&gt;Single origins, careful brewing, brunch and neighbourhood energy.&lt;/p&gt;&lt;span class=&quot;guide-count&quot; id=&quot;modernCount&quot;&gt;&lt;/span&gt;&lt;/div&gt;
+        &lt;div class=&quot;guide-action-wrap&quot;&gt;&lt;span class=&quot;guide-icon&quot; aria-hidden=&quot;true&quot;&gt;✦&lt;/span&gt;&lt;button class=&quot;btn guide-action&quot; type=&quot;button&quot; data-guide=&quot;modern&quot; id=&quot;modernGuideBtn&quot;&gt;View all modern cafés&lt;/button&gt;&lt;/div&gt;
+      &lt;/article&gt;
+    &lt;/div&gt;
+  &lt;/section&gt;
+
+  &lt;section class=&quot;cafes-section&quot; aria-labelledby=&quot;allTitle&quot;&gt;
+    &lt;div class=&quot;section-heading&quot;&gt;
+      &lt;div&gt;&lt;h2 id=&quot;allTitle&quot;&gt;All coffee stops&lt;/h2&gt;&lt;p id=&quot;allSubtitle&quot;&gt;Use ← and → to browse; tap a card for the address and a Google Maps link.&lt;/p&gt;&lt;/div&gt;
+      &lt;div class=&quot;header-actions&quot;&gt;
+        &lt;label class=&quot;sort-control&quot; for=&quot;sortSelect&quot;&gt;&lt;span id=&quot;sortLabel&quot;&gt;Sort&lt;/span&gt;&lt;select id=&quot;sortSelect&quot; aria-label=&quot;Sort cafés&quot;&gt;&lt;option value=&quot;recommended&quot;&gt;Recommended&lt;/option&gt;&lt;option value=&quot;name&quot;&gt;Name A–Z&lt;/option&gt;&lt;option value=&quot;historic&quot;&gt;Historic first&lt;/option&gt;&lt;option value=&quot;modern&quot;&gt;Modern first&lt;/option&gt;&lt;/select&gt;&lt;/label&gt;
+        &lt;span class=&quot;count-pill&quot; id=&quot;allCount&quot; aria-live=&quot;polite&quot;&gt;&lt;/span&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;cafe-grid&quot; id=&quot;cafeGrid&quot; tabindex=&quot;0&quot; aria-label=&quot;All coffee stops&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;carousel-controls&quot; id=&quot;carouselControls&quot;&gt;
+      &lt;button class=&quot;carousel-arrow&quot; id=&quot;carouselPrev&quot; type=&quot;button&quot; aria-label=&quot;Previous cafés&quot; title=&quot;Previous cafés&quot;&gt;←&lt;/button&gt;
+      &lt;span class=&quot;carousel-status&quot; id=&quot;carouselStatus&quot; aria-live=&quot;polite&quot;&gt;&lt;/span&gt;
+      &lt;button class=&quot;carousel-arrow&quot; id=&quot;carouselNext&quot; type=&quot;button&quot; aria-label=&quot;Next cafés&quot; title=&quot;Next cafés&quot;&gt;→&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/section&gt;
+&lt;/main&gt;
+
+&lt;footer class=&quot;footer&quot;&gt;
+  &lt;span id=&quot;footerNote&quot;&gt;Curated for curious coffee drinkers · Paris, France&lt;/span&gt;
+  &lt;span&gt;&lt;a href=&quot;https://www.sortiraparis.com/en/where-to-eat-in-paris/brunch-cafe-tea-time/guides/270224-top-10-cafes-coffee-shops-paris&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Sortir à Paris&lt;/a&gt;&lt;/span&gt;
+&lt;/footer&gt;
+
+&lt;div class=&quot;modal-backdrop&quot; id=&quot;modalBackdrop&quot; role=&quot;dialog&quot; aria-modal=&quot;true&quot; aria-labelledby=&quot;modalTitle&quot;&gt;
+  &lt;div class=&quot;modal&quot;&gt;
+    &lt;button class=&quot;modal-close&quot; id=&quot;modalClose&quot; type=&quot;button&quot; aria-label=&quot;Close&quot;&gt;×&lt;/button&gt;
+    &lt;div id=&quot;modalContent&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;menu-backdrop&quot; id=&quot;menuBackdrop&quot; role=&quot;dialog&quot; aria-modal=&quot;true&quot; aria-labelledby=&quot;menuTitle&quot;&gt;
+  &lt;div class=&quot;menu-page&quot;&gt;
+    &lt;button class=&quot;menu-close&quot; id=&quot;menuClose&quot; type=&quot;button&quot; aria-label=&quot;Close menu&quot;&gt;×&lt;/button&gt;
+    &lt;div class=&quot;menu-kicker&quot; id=&quot;menuKicker&quot;&gt;PARIS · CARTE DES CAFÉS&lt;/div&gt;
+    &lt;h2 id=&quot;menuTitle&quot;&gt;Carte des cafés&lt;/h2&gt;
+    &lt;p id=&quot;menuSubtitle&quot;&gt;Choisissez un café pour découvrir sa spécialité et sa catégorie.&lt;/p&gt;
+    &lt;div class=&quot;menu-rule&quot; aria-hidden=&quot;true&quot;&gt;&lt;/div&gt;
+    &lt;div id=&quot;menuContent&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;toast&quot; id=&quot;toast&quot; role=&quot;status&quot;&gt;&lt;/div&gt;
+
+&lt;script&gt;
+// Browser-ready snapshot of cafes.json. Run `python sync_data.py` after editing the JSON.
+const CAFES = [{&quot;name&quot;:&quot;Maison Phê&quot;,&quot;arrondissement&quot;:&quot;4th&quot;,&quot;neighbourhood&quot;:&quot;Marais&quot;,&quot;address&quot;:&quot;Rue de la Verrerie, Paris 75004&quot;,&quot;lat&quot;:48.8555,&quot;lon&quot;:2.3527,&quot;specialty&quot;:&quot;Rare Vietnamese coffee (Liberica, Vietnamese matcha)&quot;,&quot;vibe&quot;:[&quot;specialty&quot;,&quot;trendy&quot;,&quot;unique&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;vietnamese&quot;,&quot;specialty coffee&quot;,&quot;matcha&quot;,&quot;marais&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Ralph&#x27;s Coffee&quot;,&quot;arrondissement&quot;:&quot;6th&quot;,&quot;neighbourhood&quot;:&quot;Saint-Germain-des-Prés&quot;,&quot;address&quot;:&quot;173 Boulevard Saint-Germain, Paris 75006&quot;,&quot;lat&quot;:48.8537,&quot;lon&quot;:2.3315,&quot;specialty&quot;:&quot;Ralph Lauren café in a 17th-century mansion&quot;,&quot;vibe&quot;:[&quot;elegant&quot;,&quot;chic&quot;,&quot;instagrammable&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€€&quot;,&quot;tags&quot;:[&quot;ralph lauren&quot;,&quot;luxury&quot;,&quot;saint-germain&quot;,&quot;elegant&quot;,&quot;american&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Café Shin Paris&quot;,&quot;arrondissement&quot;:&quot;10th&quot;,&quot;neighbourhood&quot;:&quot;République&quot;,&quot;address&quot;:&quot;Rue des Petites-Écuries, Paris 75010&quot;,&quot;lat&quot;:48.87384,&quot;lon&quot;:2.3493782,&quot;specialty&quot;:&quot;French-Korean fusion, gourmet lattes and pastries&quot;,&quot;vibe&quot;:[&quot;trendy&quot;,&quot;fusion&quot;,&quot;cozy&quot;],&quot;work_friendly&quot;:true,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;korean&quot;,&quot;fusion&quot;,&quot;lattes&quot;,&quot;pastries&quot;,&quot;10th&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Solaria&quot;,&quot;arrondissement&quot;:&quot;1st&quot;,&quot;neighbourhood&quot;:&quot;Louvre&quot;,&quot;address&quot;:&quot;Rue Saint-Honoré, Paris 75001&quot;,&quot;lat&quot;:48.8620384,&quot;lon&quot;:2.3401364,&quot;specialty&quot;:&quot;Comforting pastries, cozy laid-back setting&quot;,&quot;vibe&quot;:[&quot;cozy&quot;,&quot;hidden gem&quot;,&quot;pastries&quot;],&quot;work_friendly&quot;:true,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;pastries&quot;,&quot;louvre&quot;,&quot;cozy&quot;,&quot;quiet&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Le Pont Traversé&quot;,&quot;arrondissement&quot;:&quot;6th&quot;,&quot;neighbourhood&quot;:&quot;Luxembourg&quot;,&quot;address&quot;:&quot;Rue de Vaugirard, Paris 75006&quot;,&quot;lat&quot;:48.8485298,&quot;lon&quot;:2.3317749,&quot;specialty&quot;:&quot;Historic façade, gluten-free friendly, cozy&quot;,&quot;vibe&quot;:[&quot;cozy&quot;,&quot;historic&quot;,&quot;quiet&quot;],&quot;work_friendly&quot;:true,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;gluten-free&quot;,&quot;historic&quot;,&quot;luxembourg&quot;,&quot;cozy&quot;],&quot;era&quot;:&quot;historic&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;umm… cafe&quot;,&quot;arrondissement&quot;:&quot;11th&quot;,&quot;neighbourhood&quot;:&quot;Bastille&quot;,&quot;address&quot;:&quot;Near Bastille, Paris 75011&quot;,&quot;lat&quot;:48.8533,&quot;lon&quot;:2.3692,&quot;specialty&quot;:&quot;3D cat latte art, vintage-chic&quot;,&quot;vibe&quot;:[&quot;unique&quot;,&quot;instagrammable&quot;,&quot;kawaii&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;latte art&quot;,&quot;cats&quot;,&quot;instagrammable&quot;,&quot;bastille&quot;,&quot;unique&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Jana Coffee Club&quot;,&quot;arrondissement&quot;:&quot;2nd&quot;,&quot;neighbourhood&quot;:&quot;Montorgueil&quot;,&quot;address&quot;:&quot;Rue Montorgueil area, Paris 75002&quot;,&quot;lat&quot;:48.8634,&quot;lon&quot;:2.3474,&quot;specialty&quot;:&quot;Oriental matcha and coffee with dates, saffron, pistachio; sealed cans&quot;,&quot;vibe&quot;:[&quot;unique&quot;,&quot;trendy&quot;,&quot;middle-eastern&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;oriental&quot;,&quot;matcha&quot;,&quot;saffron&quot;,&quot;pistachio&quot;,&quot;unique&quot;,&quot;montorgueil&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Café de la Paix&quot;,&quot;arrondissement&quot;:&quot;9th&quot;,&quot;neighbourhood&quot;:&quot;Opéra&quot;,&quot;address&quot;:&quot;5 Place de l&#x27;Opéra, Paris 75009&quot;,&quot;lat&quot;:48.8707685,&quot;lon&quot;:2.3316957,&quot;specialty&quot;:&quot;Historic monument, opened 1862, facing Opéra Garnier&quot;,&quot;vibe&quot;:[&quot;historic&quot;,&quot;grand&quot;,&quot;iconic&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:true,&quot;price&quot;:&quot;€€€&quot;,&quot;tags&quot;:[&quot;historic&quot;,&quot;monument&quot;,&quot;opera&quot;,&quot;iconic&quot;,&quot;classic&quot;,&quot;terrace&quot;],&quot;era&quot;:&quot;historic&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Café en Rouje&quot;,&quot;arrondissement&quot;:&quot;2nd&quot;,&quot;neighbourhood&quot;:&quot;Sentier&quot;,&quot;address&quot;:&quot;Rue Bachaumont, Paris 75002&quot;,&quot;lat&quot;:48.865996,&quot;lon&quot;:2.3453121,&quot;specialty&quot;:&quot;Jeanne Damas boutique café - fashion meets coffee&quot;,&quot;vibe&quot;:[&quot;trendy&quot;,&quot;chic&quot;,&quot;instagrammable&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;fashion&quot;,&quot;trendy&quot;,&quot;chic&quot;,&quot;sentier&quot;,&quot;jeanne damas&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Hoso Basque&quot;,&quot;arrondissement&quot;:&quot;4th&quot;,&quot;neighbourhood&quot;:&quot;Marais&quot;,&quot;address&quot;:&quot;44 Rue Saint-Antoine, Paris 75004&quot;,&quot;lat&quot;:48.8541472,&quot;lon&quot;:2.3645792,&quot;specialty&quot;:&quot;Japanese-Basque cheesecake, ultra-melting texture, gourmet lattes&quot;,&quot;vibe&quot;:[&quot;unique&quot;,&quot;trendy&quot;,&quot;fusion&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;japanese&quot;,&quot;basque&quot;,&quot;cheesecake&quot;,&quot;marais&quot;,&quot;pastries&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Café Pli&quot;,&quot;arrondissement&quot;:&quot;11th&quot;,&quot;neighbourhood&quot;:&quot;Oberkampf&quot;,&quot;address&quot;:&quot;38 Rue du Faubourg du Temple, Paris 75011&quot;,&quot;lat&quot;:48.8691529,&quot;lon&quot;:2.3687512,&quot;specialty&quot;:&quot;Korean concept - write a letter to your future self&quot;,&quot;vibe&quot;:[&quot;cozy&quot;,&quot;unique&quot;,&quot;intimate&quot;],&quot;work_friendly&quot;:true,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€&quot;,&quot;tags&quot;:[&quot;korean&quot;,&quot;unique&quot;,&quot;cozy&quot;,&quot;introspective&quot;,&quot;oberkampf&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Caphette&quot;,&quot;arrondissement&quot;:&quot;11th&quot;,&quot;neighbourhood&quot;:&quot;Oberkampf&quot;,&quot;address&quot;:&quot;Rue Neuve Popincourt, Paris 75011&quot;,&quot;lat&quot;:48.864729,&quot;lon&quot;:2.3739545,&quot;specialty&quot;:&quot;Vietnamese cà phê sữa đá, pastries, Vietnamese dishes&quot;,&quot;vibe&quot;:[&quot;cozy&quot;,&quot;fusion&quot;,&quot;hidden gem&quot;],&quot;work_friendly&quot;:true,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€&quot;,&quot;tags&quot;:[&quot;vietnamese&quot;,&quot;specialty coffee&quot;,&quot;cozy&quot;,&quot;11th&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Pingwoo&quot;,&quot;arrondissement&quot;:&quot;11th&quot;,&quot;neighbourhood&quot;:&quot;Bastille&quot;,&quot;address&quot;:&quot;Paris 75011&quot;,&quot;lat&quot;:48.8557,&quot;lon&quot;:2.3701,&quot;specialty&quot;:&quot;Cat lattes, flowery decor, fusion brunch&quot;,&quot;vibe&quot;:[&quot;cozy&quot;,&quot;instagrammable&quot;,&quot;brunch&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;cat lattes&quot;,&quot;brunch&quot;,&quot;flowery&quot;,&quot;fusion&quot;,&quot;instagrammable&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Café de Flore&quot;,&quot;arrondissement&quot;:&quot;6th&quot;,&quot;neighbourhood&quot;:&quot;Saint-Germain-des-Prés&quot;,&quot;address&quot;:&quot;172 Boulevard Saint-Germain, Paris 75006&quot;,&quot;lat&quot;:48.8541444,&quot;lon&quot;:2.3326307,&quot;specialty&quot;:&quot;Iconic literary café since 1887, Sartre and Beauvoir&#x27;s HQ&quot;,&quot;vibe&quot;:[&quot;iconic&quot;,&quot;historic&quot;,&quot;literary&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:true,&quot;price&quot;:&quot;€€€&quot;,&quot;tags&quot;:[&quot;iconic&quot;,&quot;historic&quot;,&quot;literary&quot;,&quot;saint-germain&quot;,&quot;classic&quot;,&quot;terrace&quot;],&quot;era&quot;:&quot;historic&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Les Deux Magots&quot;,&quot;arrondissement&quot;:&quot;6th&quot;,&quot;neighbourhood&quot;:&quot;Saint-Germain-des-Prés&quot;,&quot;address&quot;:&quot;6 Place Saint-Germain-des-Prés, Paris 75006&quot;,&quot;lat&quot;:48.854069,&quot;lon&quot;:2.3330634,&quot;specialty&quot;:&quot;Legendary literary café, Hemingway and Picasso&#x27;s hangout&quot;,&quot;vibe&quot;:[&quot;iconic&quot;,&quot;historic&quot;,&quot;literary&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:true,&quot;price&quot;:&quot;€€€&quot;,&quot;tags&quot;:[&quot;iconic&quot;,&quot;historic&quot;,&quot;literary&quot;,&quot;saint-germain&quot;,&quot;hemingway&quot;,&quot;terrace&quot;],&quot;era&quot;:&quot;historic&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Lomi&quot;,&quot;arrondissement&quot;:&quot;18th&quot;,&quot;neighbourhood&quot;:&quot;Montmartre&quot;,&quot;address&quot;:&quot;3ter Rue Marcadet, Paris 75018&quot;,&quot;lat&quot;:48.8903056,&quot;lon&quot;:2.3552644,&quot;specialty&quot;:&quot;Specialty coffee roaster, one of Paris&#x27;s best espressos&quot;,&quot;vibe&quot;:[&quot;specialty&quot;,&quot;work-friendly&quot;,&quot;minimal&quot;],&quot;work_friendly&quot;:true,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;specialty coffee&quot;,&quot;roaster&quot;,&quot;espresso&quot;,&quot;montmartre&quot;,&quot;work-friendly&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Télescope&quot;,&quot;arrondissement&quot;:&quot;1st&quot;,&quot;neighbourhood&quot;:&quot;Palais Royal&quot;,&quot;address&quot;:&quot;5 Rue Villedo, Paris 75001&quot;,&quot;lat&quot;:48.865,&quot;lon&quot;:2.3388,&quot;specialty&quot;:&quot;Pioneer of Paris specialty coffee, excellent flat white&quot;,&quot;vibe&quot;:[&quot;specialty&quot;,&quot;minimal&quot;,&quot;quiet&quot;],&quot;work_friendly&quot;:true,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;specialty coffee&quot;,&quot;flat white&quot;,&quot;palais royal&quot;,&quot;pioneer&quot;,&quot;quiet&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Café Kitsuné&quot;,&quot;arrondissement&quot;:&quot;1st&quot;,&quot;neighbourhood&quot;:&quot;Palais Royal&quot;,&quot;address&quot;:&quot;51 Galerie de Montpensier, Paris 75001&quot;,&quot;lat&quot;:48.8641,&quot;lon&quot;:2.3368,&quot;specialty&quot;:&quot;Japanese aesthetic, in the Palais Royal gardens&quot;,&quot;vibe&quot;:[&quot;trendy&quot;,&quot;instagrammable&quot;,&quot;japanese&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:true,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;japanese&quot;,&quot;palais royal&quot;,&quot;garden&quot;,&quot;trendy&quot;,&quot;terrace&quot;,&quot;instagrammable&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Ten Belles&quot;,&quot;arrondissement&quot;:&quot;10th&quot;,&quot;neighbourhood&quot;:&quot;Canal Saint-Martin&quot;,&quot;address&quot;:&quot;10 Rue de la Grange aux Belles, Paris 75010&quot;,&quot;lat&quot;:48.8734923,&quot;lon&quot;:2.3647376,&quot;specialty&quot;:&quot;Specialty coffee by the Canal Saint-Martin, great food&quot;,&quot;vibe&quot;:[&quot;specialty&quot;,&quot;hipster&quot;,&quot;canal&quot;],&quot;work_friendly&quot;:true,&quot;terrace&quot;:true,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;specialty coffee&quot;,&quot;canal saint-martin&quot;,&quot;hipster&quot;,&quot;brunch&quot;,&quot;terrace&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Coutume Café&quot;,&quot;arrondissement&quot;:&quot;7th&quot;,&quot;neighbourhood&quot;:&quot;Saint-Thomas-d&#x27;Aquin&quot;,&quot;address&quot;:&quot;47 Rue de Babylone, Paris 75007&quot;,&quot;lat&quot;:48.851,&quot;lon&quot;:2.3196,&quot;specialty&quot;:&quot;Australian-style specialty coffee, spacious and light&quot;,&quot;vibe&quot;:[&quot;specialty&quot;,&quot;work-friendly&quot;,&quot;airy&quot;],&quot;work_friendly&quot;:true,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;specialty coffee&quot;,&quot;australian&quot;,&quot;spacious&quot;,&quot;work-friendly&quot;,&quot;7th&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Boot Café&quot;,&quot;arrondissement&quot;:&quot;3rd&quot;,&quot;neighbourhood&quot;:&quot;Marais&quot;,&quot;address&quot;:&quot;19 Rue du Pont aux Choux, Paris 75003&quot;,&quot;lat&quot;:48.8611678,&quot;lon&quot;:2.3653264,&quot;specialty&quot;:&quot;Tiny specialty café in a former cobbler&#x27;s shop&quot;,&quot;vibe&quot;:[&quot;hidden gem&quot;,&quot;cozy&quot;,&quot;specialty&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€&quot;,&quot;tags&quot;:[&quot;specialty coffee&quot;,&quot;hidden gem&quot;,&quot;tiny&quot;,&quot;marais&quot;,&quot;unique&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Fragments&quot;,&quot;arrondissement&quot;:&quot;3rd&quot;,&quot;neighbourhood&quot;:&quot;Marais&quot;,&quot;address&quot;:&quot;76 Rue des Tournelles, Paris 75003&quot;,&quot;lat&quot;:48.8568,&quot;lon&quot;:2.362,&quot;specialty&quot;:&quot;Specialty coffee, natural wines, light bites&quot;,&quot;vibe&quot;:[&quot;specialty&quot;,&quot;hipster&quot;,&quot;relaxed&quot;],&quot;work_friendly&quot;:true,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;specialty coffee&quot;,&quot;natural wine&quot;,&quot;marais&quot;,&quot;relaxed&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;KB CaféShop&quot;,&quot;arrondissement&quot;:&quot;9th&quot;,&quot;neighbourhood&quot;:&quot;South Pigalle (SoPi)&quot;,&quot;address&quot;:&quot;53 Avenue Trudaine, Paris 75009&quot;,&quot;lat&quot;:48.8803,&quot;lon&quot;:2.3432,&quot;specialty&quot;:&quot;Australian-style café, one of Paris&#x27;s first specialty spots&quot;,&quot;vibe&quot;:[&quot;specialty&quot;,&quot;hipster&quot;,&quot;brunch&quot;],&quot;work_friendly&quot;:true,&quot;terrace&quot;:true,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;specialty coffee&quot;,&quot;australian&quot;,&quot;sopi&quot;,&quot;brunch&quot;,&quot;terrace&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Honor Café&quot;,&quot;arrondissement&quot;:&quot;8th&quot;,&quot;neighbourhood&quot;:&quot;Faubourg Saint-Honoré&quot;,&quot;address&quot;:&quot;54 Rue du Faubourg Saint-Honoré, Paris 75008&quot;,&quot;lat&quot;:48.8707,&quot;lon&quot;:2.3147,&quot;specialty&quot;:&quot;Specialty coffee near the Tuileries garden, sleek minimal design&quot;,&quot;vibe&quot;:[&quot;specialty&quot;,&quot;minimal&quot;,&quot;elegant&quot;],&quot;work_friendly&quot;:true,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;specialty coffee&quot;,&quot;tuileries&quot;,&quot;minimal&quot;,&quot;elegant&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Café Verlet&quot;,&quot;arrondissement&quot;:&quot;1st&quot;,&quot;neighbourhood&quot;:&quot;Palais Royal&quot;,&quot;address&quot;:&quot;256 Rue Saint-Honoré, Paris 75001&quot;,&quot;lat&quot;:48.8641109,&quot;lon&quot;:2.3338964,&quot;specialty&quot;:&quot;Historic roaster since 1880, finest single-origin beans&quot;,&quot;vibe&quot;:[&quot;historic&quot;,&quot;classic&quot;,&quot;specialty&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;historic&quot;,&quot;roaster&quot;,&quot;since 1880&quot;,&quot;specialty coffee&quot;,&quot;palais royal&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Belleville Brûlerie&quot;,&quot;arrondissement&quot;:&quot;19th&quot;,&quot;neighbourhood&quot;:&quot;Belleville&quot;,&quot;address&quot;:&quot;10 Rue de Pradier, Paris 75019&quot;,&quot;lat&quot;:48.8759,&quot;lon&quot;:2.3786,&quot;specialty&quot;:&quot;Award-winning specialty roaster, exceptional pour-over&quot;,&quot;vibe&quot;:[&quot;specialty&quot;,&quot;work-friendly&quot;,&quot;minimal&quot;],&quot;work_friendly&quot;:true,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;specialty coffee&quot;,&quot;roaster&quot;,&quot;pour-over&quot;,&quot;award-winning&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Anticafé Louvre&quot;,&quot;arrondissement&quot;:&quot;1st&quot;,&quot;neighbourhood&quot;:&quot;Louvre&quot;,&quot;address&quot;:&quot;79 Rue de Rivoli, Paris 75001&quot;,&quot;lat&quot;:48.8609,&quot;lon&quot;:2.3468,&quot;specialty&quot;:&quot;Pay per hour, unlimited drinks, ideal for working or studying&quot;,&quot;vibe&quot;:[&quot;work-friendly&quot;,&quot;social&quot;,&quot;coworking&quot;],&quot;work_friendly&quot;:true,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€&quot;,&quot;tags&quot;:[&quot;work-friendly&quot;,&quot;coworking&quot;,&quot;pay per hour&quot;,&quot;unlimited drinks&quot;,&quot;louvre&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Chez Prune&quot;,&quot;arrondissement&quot;:&quot;10th&quot;,&quot;neighbourhood&quot;:&quot;Canal Saint-Martin&quot;,&quot;address&quot;:&quot;36 Rue Beaurepaire, Paris 75010&quot;,&quot;lat&quot;:48.8716184,&quot;lon&quot;:2.3645623,&quot;specialty&quot;:&quot;Iconic Canal Saint-Martin café, terrace, laid-back Parisian vibe&quot;,&quot;vibe&quot;:[&quot;iconic&quot;,&quot;relaxed&quot;,&quot;canal&quot;,&quot;terrace&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:true,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;canal saint-martin&quot;,&quot;terrace&quot;,&quot;iconic&quot;,&quot;relaxed&quot;,&quot;parisian&quot;],&quot;era&quot;:&quot;historic&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Café Charlot&quot;,&quot;arrondissement&quot;:&quot;3rd&quot;,&quot;neighbourhood&quot;:&quot;Marais&quot;,&quot;address&quot;:&quot;38 Rue de Bretagne, Paris 75003&quot;,&quot;lat&quot;:48.8630156,&quot;lon&quot;:2.3625783,&quot;specialty&quot;:&quot;Classic Parisian brasserie-café, great terrace, people-watching&quot;,&quot;vibe&quot;:[&quot;classic&quot;,&quot;parisian&quot;,&quot;terrace&quot;,&quot;brunch&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:true,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;brasserie&quot;,&quot;terrace&quot;,&quot;marais&quot;,&quot;brunch&quot;,&quot;classic parisian&quot;],&quot;era&quot;:&quot;historic&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Dose - Dealer de Café&quot;,&quot;arrondissement&quot;:&quot;5th&quot;,&quot;neighbourhood&quot;:&quot;Mouffetard&quot;,&quot;address&quot;:&quot;73 Rue Mouffetard, Paris 75005&quot;,&quot;lat&quot;:48.8449,&quot;lon&quot;:2.3511,&quot;specialty&quot;:&quot;Specialty coffee, great cold brew, near Latin Quarter&quot;,&quot;vibe&quot;:[&quot;specialty&quot;,&quot;hipster&quot;,&quot;student&quot;],&quot;work_friendly&quot;:true,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€&quot;,&quot;tags&quot;:[&quot;specialty coffee&quot;,&quot;cold brew&quot;,&quot;latin quarter&quot;,&quot;student&quot;,&quot;mouffetard&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;La Caféothèque&quot;,&quot;arrondissement&quot;:&quot;4th&quot;,&quot;neighbourhood&quot;:&quot;Île Saint-Louis&quot;,&quot;address&quot;:&quot;52 Rue de l&#x27;Hôtel de Ville, Paris 75004&quot;,&quot;lat&quot;:48.8544379,&quot;lon&quot;:2.3558365,&quot;specialty&quot;:&quot;Coffee museum and specialty café, exceptional single-origins&quot;,&quot;vibe&quot;:[&quot;specialty&quot;,&quot;unique&quot;,&quot;educational&quot;],&quot;work_friendly&quot;:true,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;coffee museum&quot;,&quot;specialty coffee&quot;,&quot;single-origin&quot;,&quot;île saint-louis&quot;,&quot;unique&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Hardware Société&quot;,&quot;arrondissement&quot;:&quot;2nd&quot;,&quot;neighbourhood&quot;:&quot;Montorgueil&quot;,&quot;address&quot;:&quot;9 Rue Léon Cladel, Paris 75002&quot;,&quot;lat&quot;:48.8662,&quot;lon&quot;:2.3467,&quot;specialty&quot;:&quot;Australian brunch café, specialty coffee, eggs Benedict&quot;,&quot;vibe&quot;:[&quot;brunch&quot;,&quot;specialty&quot;,&quot;hipster&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;australian&quot;,&quot;brunch&quot;,&quot;specialty coffee&quot;,&quot;montorgueil&quot;,&quot;eggs benedict&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Shakespeare and Company Café&quot;,&quot;arrondissement&quot;:&quot;5th&quot;,&quot;neighbourhood&quot;:&quot;Latin Quarter&quot;,&quot;address&quot;:&quot;37 Rue de la Bûcherie, Paris 75005&quot;,&quot;lat&quot;:48.8527,&quot;lon&quot;:2.3471,&quot;specialty&quot;:&quot;Café attached to the iconic bookshop, literary vibe, great matcha&quot;,&quot;vibe&quot;:[&quot;literary&quot;,&quot;iconic&quot;,&quot;cozy&quot;],&quot;work_friendly&quot;:true,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;bookshop&quot;,&quot;literary&quot;,&quot;iconic&quot;,&quot;matcha&quot;,&quot;latin quarter&quot;,&quot;notre-dame&quot;],&quot;era&quot;:&quot;historic&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Café Contrescarpe&quot;,&quot;arrondissement&quot;:&quot;5th&quot;,&quot;neighbourhood&quot;:&quot;Mouffetard&quot;,&quot;address&quot;:&quot;Place de la Contrescarpe, Paris 75005&quot;,&quot;lat&quot;:48.8465,&quot;lon&quot;:2.3519,&quot;specialty&quot;:&quot;Classic Parisian café on a lively square, Hemingway territory&quot;,&quot;vibe&quot;:[&quot;classic&quot;,&quot;parisian&quot;,&quot;historic&quot;,&quot;terrace&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:true,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;classic&quot;,&quot;parisian&quot;,&quot;terrace&quot;,&quot;mouffetard&quot;,&quot;hemingway&quot;,&quot;historic&quot;],&quot;era&quot;:&quot;historic&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Café Constant&quot;,&quot;arrondissement&quot;:&quot;7th&quot;,&quot;neighbourhood&quot;:&quot;Invalides&quot;,&quot;address&quot;:&quot;139 Rue Saint-Dominique, Paris 75007&quot;,&quot;lat&quot;:48.8572,&quot;lon&quot;:2.3061,&quot;specialty&quot;:&quot;Relaxed neighbourhood bistro-café by chef Christian Constant&quot;,&quot;vibe&quot;:[&quot;classic&quot;,&quot;relaxed&quot;,&quot;neighbourhood&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:true,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;bistro&quot;,&quot;classic&quot;,&quot;7th&quot;,&quot;saint-dominique&quot;,&quot;terrace&quot;,&quot;neighbourhood&quot;],&quot;era&quot;:&quot;historic&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Le Café du Marché&quot;,&quot;arrondissement&quot;:&quot;7th&quot;,&quot;neighbourhood&quot;:&quot;Rue Cler&quot;,&quot;address&quot;:&quot;38 Rue Cler, Paris 75007&quot;,&quot;lat&quot;:48.8574,&quot;lon&quot;:2.304,&quot;specialty&quot;:&quot;Lively market street café, great terrace, quintessential Parisian&quot;,&quot;vibe&quot;:[&quot;classic&quot;,&quot;parisian&quot;,&quot;terrace&quot;,&quot;market&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:true,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;market&quot;,&quot;terrace&quot;,&quot;rue cler&quot;,&quot;classic parisian&quot;,&quot;7th&quot;,&quot;bustling&quot;],&quot;era&quot;:&quot;historic&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Café Pigalle&quot;,&quot;arrondissement&quot;:&quot;9th&quot;,&quot;neighbourhood&quot;:&quot;South Pigalle (SoPi)&quot;,&quot;address&quot;:&quot;7 Rue Henry Monnier, Paris 75009&quot;,&quot;lat&quot;:48.8816,&quot;lon&quot;:2.3388,&quot;specialty&quot;:&quot;Neighbourhood gem in SoPi, specialty coffee, great natural wine&quot;,&quot;vibe&quot;:[&quot;hipster&quot;,&quot;neighbourhood&quot;,&quot;relaxed&quot;],&quot;work_friendly&quot;:true,&quot;terrace&quot;:true,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;specialty coffee&quot;,&quot;natural wine&quot;,&quot;sopi&quot;,&quot;neighbourhood&quot;,&quot;terrace&quot;,&quot;hipster&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Café des Deux Moulins&quot;,&quot;arrondissement&quot;:&quot;18th&quot;,&quot;neighbourhood&quot;:&quot;Montmartre&quot;,&quot;address&quot;:&quot;15 Rue Lepic, Paris 75018&quot;,&quot;lat&quot;:48.8842,&quot;lon&quot;:2.3328,&quot;specialty&quot;:&quot;The Amélie café - iconic film location, classic Parisian brasserie&quot;,&quot;vibe&quot;:[&quot;iconic&quot;,&quot;classic&quot;,&quot;film&quot;,&quot;historic&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;amélie&quot;,&quot;iconic&quot;,&quot;film&quot;,&quot;montmartre&quot;,&quot;classic&quot;,&quot;historic&quot;,&quot;brasserie&quot;],&quot;era&quot;:&quot;historic&quot;,&quot;source&quot;:&quot;Sortir à Paris / Paris café guides&quot;},{&quot;name&quot;:&quot;Le Procope&quot;,&quot;arrondissement&quot;:&quot;6th&quot;,&quot;neighbourhood&quot;:&quot;Saint-Germain-des-Prés&quot;,&quot;address&quot;:&quot;13 Rue de l&#x27;Ancienne Comédie, Paris 75006&quot;,&quot;lat&quot;:48.8530058,&quot;lon&quot;:2.3387359,&quot;specialty&quot;:&quot;Historic literary café and restaurant, serving since 1686&quot;,&quot;vibe&quot;:[&quot;historic&quot;,&quot;literary&quot;,&quot;iconic&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€€&quot;,&quot;tags&quot;:[&quot;historic&quot;,&quot;literary&quot;,&quot;classic&quot;,&quot;saint-germain&quot;],&quot;era&quot;:&quot;historic&quot;,&quot;source&quot;:&quot;Official Le Procope address and history&quot;},{&quot;name&quot;:&quot;Le Select&quot;,&quot;arrondissement&quot;:&quot;6th&quot;,&quot;neighbourhood&quot;:&quot;Montparnasse&quot;,&quot;address&quot;:&quot;99 Boulevard du Montparnasse, Paris 75006&quot;,&quot;lat&quot;:48.8426185,&quot;lon&quot;:2.3283851,&quot;specialty&quot;:&quot;Belle Époque brasserie and a classic Montparnasse terrace&quot;,&quot;vibe&quot;:[&quot;historic&quot;,&quot;classic&quot;,&quot;terrace&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:true,&quot;price&quot;:&quot;€€€&quot;,&quot;tags&quot;:[&quot;historic&quot;,&quot;brasserie&quot;,&quot;terrace&quot;,&quot;montparnasse&quot;],&quot;era&quot;:&quot;historic&quot;,&quot;source&quot;:&quot;Paris historic café guides&quot;},{&quot;name&quot;:&quot;Angelina&quot;,&quot;arrondissement&quot;:&quot;8th&quot;,&quot;neighbourhood&quot;:&quot;Madeleine&quot;,&quot;address&quot;:&quot;8 Place de la Madeleine, Paris 75008&quot;,&quot;lat&quot;:48.8708,&quot;lon&quot;:2.3265,&quot;specialty&quot;:&quot;Tradition-meets-indulgence: hot chocolate, coffee and pastries&quot;,&quot;vibe&quot;:[&quot;historic&quot;,&quot;classic&quot;,&quot;pastries&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€€&quot;,&quot;tags&quot;:[&quot;historic&quot;,&quot;hot chocolate&quot;,&quot;pastries&quot;,&quot;madeleine&quot;],&quot;era&quot;:&quot;historic&quot;,&quot;source&quot;:&quot;Paris classic café guides&quot;},{&quot;name&quot;:&quot;Le Fouquet&#x27;s&quot;,&quot;arrondissement&quot;:&quot;8th&quot;,&quot;neighbourhood&quot;:&quot;Champs-Élysées&quot;,&quot;address&quot;:&quot;99 Avenue des Champs-Élysées, Paris 75008&quot;,&quot;lat&quot;:48.8698,&quot;lon&quot;:2.3075,&quot;specialty&quot;:&quot;Grand historic brasserie with a lively Champs-Élysées terrace&quot;,&quot;vibe&quot;:[&quot;historic&quot;,&quot;grand&quot;,&quot;terrace&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:true,&quot;price&quot;:&quot;€€€&quot;,&quot;tags&quot;:[&quot;historic&quot;,&quot;brasserie&quot;,&quot;terrace&quot;,&quot;champs-elysees&quot;],&quot;era&quot;:&quot;historic&quot;,&quot;source&quot;:&quot;Paris historic café guides&quot;},{&quot;name&quot;:&quot;HolyBelly&quot;,&quot;arrondissement&quot;:&quot;10th&quot;,&quot;neighbourhood&quot;:&quot;Canal Saint-Martin&quot;,&quot;address&quot;:&quot;5 Rue Lucien Sampaix, Paris 75010&quot;,&quot;lat&quot;:48.871003,&quot;lon&quot;:2.3598192,&quot;specialty&quot;:&quot;Specialty coffee, generous brunch and a social neighbourhood atmosphere&quot;,&quot;vibe&quot;:[&quot;specialty&quot;,&quot;brunch&quot;,&quot;social&quot;],&quot;work_friendly&quot;:true,&quot;terrace&quot;:true,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;specialty coffee&quot;,&quot;brunch&quot;,&quot;canal saint-martin&quot;,&quot;terrace&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;Official HolyBelly website + OpenStreetMap&quot;},{&quot;name&quot;:&quot;Le Dôme&quot;,&quot;arrondissement&quot;:&quot;14th&quot;,&quot;neighbourhood&quot;:&quot;Montparnasse&quot;,&quot;address&quot;:&quot;Rue Delambre, Paris 75014&quot;,&quot;lat&quot;:48.8419389,&quot;lon&quot;:2.3291136,&quot;specialty&quot;:&quot;Montparnasse neighbourhood café and brasserie&quot;,&quot;vibe&quot;:[&quot;historic&quot;,&quot;iconic&quot;,&quot;terrace&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:true,&quot;price&quot;:&quot;€€€&quot;,&quot;tags&quot;:[&quot;historic&quot;,&quot;brasserie&quot;,&quot;terrace&quot;,&quot;montparnasse&quot;,&quot;artists&quot;],&quot;era&quot;:&quot;historic&quot;,&quot;source&quot;:&quot;OpenStreetMap venue listing&quot;,&quot;map_query&quot;:&quot;Le Dôme, Montparnasse, Paris 75014&quot;},{&quot;name&quot;:&quot;Inform Café&quot;,&quot;arrondissement&quot;:&quot;18th&quot;,&quot;neighbourhood&quot;:&quot;Clignancourt&quot;,&quot;address&quot;:&quot;27 Rue d&#x27;Orsel, Paris 75018&quot;,&quot;lat&quot;:48.8837775,&quot;lon&quot;:2.3441768,&quot;specialty&quot;:&quot;Neighbourhood brunch café with coffee and seasonal food&quot;,&quot;vibe&quot;:[&quot;brunch&quot;,&quot;neighbourhood&quot;,&quot;social&quot;],&quot;work_friendly&quot;:true,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;brunch&quot;,&quot;coffee&quot;,&quot;clignancourt&quot;,&quot;montmartre&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;OpenStreetMap venue listing&quot;},{&quot;name&quot;:&quot;Café du Commerce&quot;,&quot;arrondissement&quot;:&quot;12th&quot;,&quot;neighbourhood&quot;:&quot;Picpus&quot;,&quot;address&quot;:&quot;33 Boulevard de Reuilly, Paris 75012&quot;,&quot;lat&quot;:48.839491,&quot;lon&quot;:2.3926406,&quot;specialty&quot;:&quot;Classic neighbourhood café near Picpus&quot;,&quot;vibe&quot;:[&quot;classic&quot;,&quot;neighbourhood&quot;,&quot;cozy&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;classic&quot;,&quot;coffee&quot;,&quot;picpus&quot;,&quot;reuilly&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;OpenStreetMap venue listing&quot;},{&quot;name&quot;:&quot;Bomby&#x27;s Cafe&quot;,&quot;arrondissement&quot;:&quot;13th&quot;,&quot;neighbourhood&quot;:&quot;Place d&#x27;Italie&quot;,&quot;address&quot;:&quot;Place d&#x27;Italie, Paris 75013&quot;,&quot;lat&quot;:48.8317268,&quot;lon&quot;:2.3568922,&quot;specialty&quot;:&quot;Neighbourhood café near Place d&#x27;Italie&quot;,&quot;vibe&quot;:[&quot;cozy&quot;,&quot;neighbourhood&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;coffee&quot;,&quot;place d&#x27;italie&quot;,&quot;13th&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;OpenStreetMap venue listing&quot;},{&quot;name&quot;:&quot;Charivari Café&quot;,&quot;arrondissement&quot;:&quot;13th&quot;,&quot;neighbourhood&quot;:&quot;Croulebarbe&quot;,&quot;address&quot;:&quot;Boulevard Auguste Blanqui, Paris 75013&quot;,&quot;lat&quot;:48.8303481,&quot;lon&quot;:2.3510629,&quot;specialty&quot;:&quot;Relaxed neighbourhood coffee stop&quot;,&quot;vibe&quot;:[&quot;cozy&quot;,&quot;neighbourhood&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;coffee&quot;,&quot;croulebarbe&quot;,&quot;13th&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;OpenStreetMap venue listing&quot;},{&quot;name&quot;:&quot;Café MMAT Place&quot;,&quot;arrondissement&quot;:&quot;15th&quot;,&quot;neighbourhood&quot;:&quot;Saint-Lambert&quot;,&quot;address&quot;:&quot;99 Rue Blomet, Paris 75015&quot;,&quot;lat&quot;:48.8404398,&quot;lon&quot;:2.2993795,&quot;specialty&quot;:&quot;Neighbourhood café on Rue Blomet&quot;,&quot;vibe&quot;:[&quot;cozy&quot;,&quot;neighbourhood&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;coffee&quot;,&quot;blomet&quot;,&quot;saint-lambert&quot;,&quot;15th&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;OpenStreetMap venue listing&quot;},{&quot;name&quot;:&quot;Café Templier&quot;,&quot;arrondissement&quot;:&quot;15th&quot;,&quot;neighbourhood&quot;:&quot;Necker&quot;,&quot;address&quot;:&quot;25 Bis Rue de l&#x27;Armorique, Paris 75015&quot;,&quot;lat&quot;:48.838852,&quot;lon&quot;:2.3147748,&quot;specialty&quot;:&quot;Neighbourhood café and restaurant with a classic Parisian feel&quot;,&quot;vibe&quot;:[&quot;classic&quot;,&quot;neighbourhood&quot;,&quot;cozy&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;coffee&quot;,&quot;templier&quot;,&quot;armorique&quot;,&quot;necker&quot;,&quot;15th&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;OpenStreetMap venue listing; opening status to verify&quot;},{&quot;name&quot;:&quot;Café Belloy&quot;,&quot;arrondissement&quot;:&quot;16th&quot;,&quot;neighbourhood&quot;:&quot;Chaillot&quot;,&quot;address&quot;:&quot;37 Avenue Kléber, Paris 75016&quot;,&quot;lat&quot;:48.8689879,&quot;lon&quot;:2.291891,&quot;specialty&quot;:&quot;Café and brunch stop on Avenue Kléber&quot;,&quot;vibe&quot;:[&quot;brunch&quot;,&quot;neighbourhood&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;brunch&quot;,&quot;coffee&quot;,&quot;kleber&quot;,&quot;chaillot&quot;,&quot;16th&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;OpenStreetMap venue listing&quot;},{&quot;name&quot;:&quot;Café de la Seine&quot;,&quot;arrondissement&quot;:&quot;16th&quot;,&quot;neighbourhood&quot;:&quot;Auteuil&quot;,&quot;address&quot;:&quot;154 Avenue de Versailles, Paris 75016&quot;,&quot;lat&quot;:48.8407506,&quot;lon&quot;:2.26469,&quot;specialty&quot;:&quot;Classic neighbourhood café by the Seine&quot;,&quot;vibe&quot;:[&quot;classic&quot;,&quot;neighbourhood&quot;,&quot;cozy&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;classic&quot;,&quot;coffee&quot;,&quot;auteuil&quot;,&quot;seine&quot;,&quot;16th&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;OpenStreetMap venue listing&quot;},{&quot;name&quot;:&quot;Café Germaine&quot;,&quot;arrondissement&quot;:&quot;17th&quot;,&quot;neighbourhood&quot;:&quot;Batignolles&quot;,&quot;address&quot;:&quot;32 Rue Lemercier, Paris 75017&quot;,&quot;lat&quot;:48.8867535,&quot;lon&quot;:2.3234855,&quot;specialty&quot;:&quot;Neighbourhood café in the Batignolles area&quot;,&quot;vibe&quot;:[&quot;cozy&quot;,&quot;neighbourhood&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;coffee&quot;,&quot;lemercier&quot;,&quot;batignolles&quot;,&quot;17th&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;OpenStreetMap venue listing&quot;},{&quot;name&quot;:&quot;Le Village Café&quot;,&quot;arrondissement&quot;:&quot;17th&quot;,&quot;neighbourhood&quot;:&quot;Plaine-Monceau&quot;,&quot;address&quot;:&quot;22 Rue de la Terrasse, Paris 75017&quot;,&quot;lat&quot;:48.8824994,&quot;lon&quot;:2.314712,&quot;specialty&quot;:&quot;Relaxed local café near Place des Ternes&quot;,&quot;vibe&quot;:[&quot;cozy&quot;,&quot;neighbourhood&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;coffee&quot;,&quot;terrace&quot;,&quot;plaine-monceau&quot;,&quot;17th&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;OpenStreetMap venue listing&quot;},{&quot;name&quot;:&quot;Cafe Tunis&quot;,&quot;arrondissement&quot;:&quot;20th&quot;,&quot;neighbourhood&quot;:&quot;Belleville&quot;,&quot;address&quot;:&quot;Rue des Couronnes, Paris 75020&quot;,&quot;lat&quot;:48.870234,&quot;lon&quot;:2.384078,&quot;specialty&quot;:&quot;Traditional neighbourhood café in Belleville&quot;,&quot;vibe&quot;:[&quot;classic&quot;,&quot;neighbourhood&quot;,&quot;cozy&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;classic&quot;,&quot;coffee&quot;,&quot;couronnes&quot;,&quot;belleville&quot;,&quot;20th&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;OpenStreetMap venue listing&quot;},{&quot;name&quot;:&quot;L&#x27;Ariel Café&quot;,&quot;arrondissement&quot;:&quot;20th&quot;,&quot;neighbourhood&quot;:&quot;Ménilmontant&quot;,&quot;address&quot;:&quot;Rue de Ménilmontant, Paris 75020&quot;,&quot;lat&quot;:48.867982,&quot;lon&quot;:2.3864489,&quot;specialty&quot;:&quot;Relaxed café on the Ménilmontant streets&quot;,&quot;vibe&quot;:[&quot;cozy&quot;,&quot;neighbourhood&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;coffee&quot;,&quot;menilmontant&quot;,&quot;20th&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;OpenStreetMap venue listing&quot;},{&quot;name&quot;:&quot;Onoul Coffee Shop&quot;,&quot;arrondissement&quot;:&quot;15th&quot;,&quot;neighbourhood&quot;:&quot;Vaugirard&quot;,&quot;address&quot;:&quot;8 Rue Gramme, Paris 75015&quot;,&quot;lat&quot;:48.8436,&quot;lon&quot;:2.2876,&quot;specialty&quot;:&quot;Specialty coffee, matcha latte and Korean-inspired treats&quot;,&quot;vibe&quot;:[&quot;cozy&quot;,&quot;specialty coffee&quot;,&quot;hidden gem&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:false,&quot;price&quot;:&quot;€€&quot;,&quot;tags&quot;:[&quot;coffee&quot;,&quot;matcha&quot;,&quot;korean&quot;,&quot;vaugirard&quot;,&quot;15th&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;Fooding and specialty coffee listings; approximate map coordinates&quot;},{&quot;name&quot;:&quot;Café Ella&quot;,&quot;arrondissement&quot;:&quot;15th&quot;,&quot;neighbourhood&quot;:&quot;Vaugirard&quot;,&quot;address&quot;:&quot;85 Rue de la Convention, Paris 75015&quot;,&quot;lat&quot;:48.8372281,&quot;lon&quot;:2.2964564,&quot;specialty&quot;:&quot;Parisian café-bistrot with brunch and a large terrace&quot;,&quot;vibe&quot;:[&quot;cozy&quot;,&quot;brunch&quot;,&quot;terrace&quot;],&quot;work_friendly&quot;:false,&quot;terrace&quot;:true,&quot;price&quot;:&quot;€€€&quot;,&quot;tags&quot;:[&quot;brunch&quot;,&quot;terrace&quot;,&quot;bistrot&quot;,&quot;vaugirard&quot;,&quot;15th&quot;],&quot;era&quot;:&quot;modern&quot;,&quot;source&quot;:&quot;Official Café Ella website; approximate map coordinates&quot;}];
+CAFES.forEach((cafe, index) =&gt; { cafe.id = index; });
+
+const DISTRICTS = {
+  1: { name: &#x27;Louvre&#x27;, short: &#x27;Louvre&#x27; },
+  2: { name: &#x27;Bourse&#x27;, short: &#x27;Bourse&#x27; },
+  3: { name: &#x27;Temple&#x27;, short: &#x27;Marais&#x27; },
+  4: { name: &#x27;Hôtel-de-Ville&#x27;, short: &#x27;Hôtel-de-Ville&#x27; },
+  5: { name: &#x27;Panthéon&#x27;, short: &#x27;Latin Quarter&#x27; },
+  6: { name: &#x27;Luxembourg&#x27;, short: &#x27;St-Germain&#x27; },
+  7: { name: &#x27;Palais-Bourbon&#x27;, short: &#x27;Rue Cler&#x27; },
+  8: { name: &#x27;Élysée&#x27;, short: &#x27;Madeleine&#x27; },
+  9: { name: &#x27;Opéra&#x27;, short: &#x27;Opéra&#x27; },
+  10: { name: &#x27;Entrepôt&#x27;, short: &#x27;Canal St-Martin&#x27; },
+  11: { name: &#x27;Popincourt&#x27;, short: &#x27;Bastille&#x27; },
+  12: { name: &#x27;Reuilly&#x27;, short: &#x27;Vincennes&#x27; },
+  13: { name: &#x27;Gobelins&#x27;, short: &#x27;Chinatown&#x27; },
+  14: { name: &#x27;Observatoire&#x27;, short: &#x27;Montparnasse&#x27; },
+  15: { name: &#x27;Vaugirard&#x27;, short: &#x27;Citroën&#x27; },
+  16: { name: &#x27;Passy&#x27;, short: &#x27;Trocadéro&#x27; },
+  17: { name: &#x27;Batignolles&#x27;, short: &#x27;Batignolles&#x27; },
+  18: { name: &#x27;Butte-Montmartre&#x27;, short: &#x27;Montmartre&#x27; },
+  19: { name: &#x27;Buttes-Chaumont&#x27;, short: &#x27;Belleville&#x27; },
+  20: { name: &#x27;Ménilmontant&#x27;, short: &#x27;Père Lachaise&#x27; }
+};
+
+const POS = {
+  18:[3,0], 19:[4,0],
+  17:[2,1], 9:[3,1], 10:[4,1], 20:[5,1],
+  16:[1,2], 8:[2,2], 2:[3,2], 3:[4,2], 11:[5,2],
+  7:[2,3], 1:[3,3], 4:[4,3], 12:[5,3],
+  15:[1,4], 6:[2,4], 5:[3,4], 13:[4,4],
+  14:[3,5]
+};
+
+const T = {
+  en: {
+    eyebrow: &#x27;PARIS · CAFÉ MENU&#x27;,
+    title: &#x27;Paris &lt;em&gt;Café Menu.&lt;/em&gt;&#x27;,
+    subtitle: &#x27;A guide to historic Parisian institutions and the city\&#x27;s newest coffee rituals.&#x27;,
+    surprise: &#x27;Surprise me&#x27;, near: &#x27;Near me&#x27;, locating: &#x27;Locating…&#x27;,
+    search: &#x27;Search by café, neighbourhood or craving…&#x27;,
+    mapTitle: &#x27;Explore by arrondissement&#x27;, mapSubtitle: &#x27;Select a hex to open its café menu.&#x27;,
+    mapHint: &#x27;Tip: select a hex to open the menu; use the dropdown for keyboard navigation.&#x27;,
+    allTitle: &#x27;All coffee stops&#x27;, allSubtitle: &#x27;Use ← and → to browse; tap a card for the address and a Google Maps link.&#x27;,
+    previousCafes: &#x27;Previous cafés&#x27;, nextCafes: &#x27;Next cafés&#x27;, carouselRange: (start, end, total) =&gt; `${start}–${end} of ${total}`,
+    guideTitle: &#x27;Two ways to take a coffee break&#x27;, guideSubtitle: &#x27;Follow the old rituals or try something new.&#x27;,
+    historicTitle: &#x27;The historic Paris way&#x27;, historicText: &#x27;Literary tables, marble tops, terraces and a century of stories.&#x27;,
+    modernTitle: &#x27;The new roast way&#x27;, modernText: &#x27;Single origins, careful brewing, brunch and neighbourhood energy.&#x27;,
+    footer: &#x27;Curated for curious coffee drinkers · Paris, France&#x27;,
+    districtLabel: &#x27;Arrondissement&#x27;, allDistricts: &#x27;All districts&#x27;, coverage: n =&gt; `${n}/20 arrondissements covered`,
+    clearFilters: &#x27;Clear filters&#x27;,
+    viewHistoric: &#x27;View all historic cafés&#x27;, viewModern: &#x27;View all modern cafés&#x27;,
+    sort: &#x27;Sort&#x27;, sortRecommended: &#x27;Recommended&#x27;, sortName: &#x27;Name A–Z&#x27;, sortHistoric: &#x27;Historic first&#x27;, sortModern: &#x27;Modern first&#x27;,
+    historicCollection: &#x27;historic cafés&#x27;, modernCollection: &#x27;modern cafés&#x27;, skip: &#x27;Skip to café results&#x27;,
+    source: &#x27;&lt;strong&gt;About this guide&lt;/strong&gt;&lt;br&gt;Curated from Sortir à Paris, official café pages, specialty-coffee guides and current venue listings. Opening hours and details can change; check before you go.&#x27;,
+    filters: { all: &#x27;All stops&#x27;, historic: &#x27;Historic&#x27;, modern: &#x27;Modern &amp; specialty&#x27;, work: &#x27;Work-friendly&#x27;, terrace: &#x27;Terrace&#x27;, pastries: &#x27;Pastries&#x27;, cozy: &#x27;Cozy&#x27; },
+    historic: &#x27;Historic&#x27;, modern: &#x27;Modern&#x27;, stops: n =&gt; `${n} stop${n === 1 ? &#x27;&#x27; : &#x27;s&#x27;}`,
+    arr: n =&gt; n === 1 ? &#x27;1st&#x27; : n === 2 ? &#x27;2nd&#x27; : n === 3 ? &#x27;3rd&#x27; : `${n}th`,
+    arrLong: n =&gt; `${n === 1 ? &#x27;1st&#x27; : n === 2 ? &#x27;2nd&#x27; : n === 3 ? &#x27;3rd&#x27; : `${n}th`} arrondissement`,
+    placeholderTitle: &#x27;Find your Paris pour-over&#x27;, placeholderText: &#x27;Choose an arrondissement on the map, search for a craving, or let us pick a café for you.&#x27;,
+    pickForMe: &#x27;Pick a café for me&#x27;, clearDistrict: &#x27;Clear district filter&#x27;,
+    noStops: &#x27;No saved stops here yet&#x27;, noStopsText: &#x27;Try another arrondissement or clear your filters.&#x27;,
+    noResults: &#x27;No cafés match that search&#x27;, noResultsText: &#x27;Try a neighbourhood, “terrace”, “historic” or “espresso”.&#x27;,
+    address: &#x27;Address&#x27;, price: &#x27;Price&#x27;, goodFor: &#x27;Good for&#x27;, openMaps: &#x27;Open in Google Maps&#x27;, close: &#x27;Close&#x27;,
+    work: &#x27;Laptops welcome&#x27;, noWork: &#x27;Casual stop&#x27;, terrace: &#x27;Terrace&#x27;, sourceLabel: &#x27;Source&#x27;,
+    menuKicker: &#x27;PARIS · CAFÉ MENU&#x27;, menuTitle: &#x27;Café menu&#x27;, menuSubtitle: &#x27;Choose a café to see its speciality and category.&#x27;,
+    specialty: &#x27;Speciality&#x27;, view: &#x27;View&#x27;, viewCafe: &#x27;View café page&#x27;, backToMenu: &#x27;Back to menu&#x27;, categories: &#x27;Categories&#x27;, openMenu: &#x27;Open café menu&#x27;, selectDistrict: &#x27;Select an arrondissement&#x27;,
+    nearSuccess: &#x27;Cafés sorted by distance from you&#x27;, nearError: &#x27;Location is unavailable. Allow location access in your browser and try again.&#x27;, nearPermission: &#x27;Location permission was denied. Allow it in your browser settings and try again.&#x27;, nearTimeout: &#x27;Location timed out. Please try again.&#x27;,
+    showing: n =&gt; `${n} café${n === 1 ? &#x27;&#x27; : &#x27;s&#x27;}`,
+    km: n =&gt; `${n &lt; 10 ? n.toFixed(1) : Math.round(n)} km away`,
+    legend: [&#x27;No saved stops&#x27;, &#x27;1–2 stops&#x27;, &#x27;3–4 stops&#x27;, &#x27;5+ stops&#x27;],
+    tag: { &#x27;specialty coffee&#x27;: &#x27;Specialty&#x27;, &#x27;work-friendly&#x27;: &#x27;Work-friendly&#x27;, &#x27;hidden gem&#x27;: &#x27;Hidden gem&#x27;, &#x27;historic&#x27;: &#x27;Historic&#x27;, &#x27;terrace&#x27;: &#x27;Terrace&#x27;, &#x27;pastries&#x27;: &#x27;Pastries&#x27;, &#x27;cozy&#x27;: &#x27;Cozy&#x27;, &#x27;brunch&#x27;: &#x27;Brunch&#x27;, &#x27;literary&#x27;: &#x27;Literary&#x27;, &#x27;iconic&#x27;: &#x27;Iconic&#x27;, &#x27;classic&#x27;: &#x27;Classic&#x27;, &#x27;roaster&#x27;: &#x27;Roaster&#x27;, &#x27;instagrammable&#x27;: &#x27;Instagrammable&#x27;, &#x27;unique&#x27;: &#x27;Unique&#x27;, &#x27;neighbourhood&#x27;: &#x27;Neighbourhood&#x27; }
+  },
+  fr: {
+    eyebrow: &#x27;PARIS · CARTE DES CAFÉS&#x27;,
+    title: &#x27;Paris &lt;em&gt;Carte des cafés.&lt;/em&gt;&#x27;,
+    subtitle: &#x27;Un guide des institutions parisiennes et des nouveaux rituels du café.&#x27;,
+    surprise: &#x27;Surprise-moi&#x27;, near: &#x27;À proximité&#x27;, locating: &#x27;Localisation…&#x27;,
+    search: &#x27;Chercher un café, un quartier ou une envie…&#x27;,
+    mapTitle: &#x27;Explorer par arrondissement&#x27;, mapSubtitle: &#x27;Choisissez un hexagone pour ouvrir sa carte des cafés.&#x27;,
+    mapHint: &#x27;Astuce : choisissez un hexagone pour ouvrir le menu ; utilisez le menu déroulant au clavier.&#x27;,
+    allTitle: &#x27;Toutes les adresses café&#x27;, allSubtitle: &#x27;Utilisez ← et → pour parcourir ; touchez une carte pour l’adresse et le lien Google Maps.&#x27;,
+    previousCafes: &#x27;Cafés précédents&#x27;, nextCafes: &#x27;Cafés suivants&#x27;, carouselRange: (start, end, total) =&gt; `${start}–${end} sur ${total}`,
+    guideTitle: &#x27;Deux façons de faire une pause café&#x27;, guideSubtitle: &#x27;Suivez les anciennes traditions ou essayez du nouveau.&#x27;,
+    historicTitle: &#x27;La façon parisienne historique&#x27;, historicText: &#x27;Tables littéraires, marbre, terrasses et un siècle d’histoires.&#x27;,
+    modernTitle: &#x27;La nouvelle vague café&#x27;, modernText: &#x27;Origines, infusion soignée, brunch et énergie de quartier.&#x27;,
+    footer: &#x27;Sélectionné pour les amateurs de café curieux · Paris, France&#x27;,
+    districtLabel: &#x27;Arrondissement&#x27;, allDistricts: &#x27;Tous les arrondissements&#x27;, coverage: n =&gt; `${n}/20 arrondissements couverts`,
+    clearFilters: &#x27;Effacer les filtres&#x27;,
+    viewHistoric: &#x27;Voir tous les cafés historiques&#x27;, viewModern: &#x27;Voir tous les cafés modernes&#x27;,
+    sort: &#x27;Trier&#x27;, sortRecommended: &#x27;Recommandé&#x27;, sortName: &#x27;Nom A–Z&#x27;, sortHistoric: &#x27;Historiques d’abord&#x27;, sortModern: &#x27;Modernes d’abord&#x27;,
+    historicCollection: &#x27;cafés historiques&#x27;, modernCollection: &#x27;cafés modernes&#x27;, skip: &#x27;Aller aux résultats café&#x27;,
+    source: &#x27;&lt;strong&gt;À propos de ce guide&lt;/strong&gt;&lt;br&gt;Sélection à partir de Sortir à Paris, des pages officielles des cafés, de guides de spécialité et des listings de lieux actuels. Les horaires peuvent changer ; vérifiez avant de venir.&#x27;,
+    filters: { all: &#x27;Tous&#x27;, historic: &#x27;Historiques&#x27;, modern: &#x27;Modernes &amp; specialty&#x27;, work: &#x27;Pour travailler&#x27;, terrace: &#x27;Terrasse&#x27;, pastries: &#x27;Pâtisseries&#x27;, cozy: &#x27;Cosy&#x27; },
+    historic: &#x27;Historique&#x27;, modern: &#x27;Moderne&#x27;, stops: n =&gt; `${n} adresse${n === 1 ? &#x27;&#x27; : &#x27;s&#x27;}`,
+    arr: n =&gt; n === 1 ? &#x27;1er&#x27; : `${n}e`,
+    arrLong: n =&gt; `${n === 1 ? &#x27;1er&#x27; : `${n}e`} arrondissement`,
+    placeholderTitle: &#x27;Trouvez votre café à Paris&#x27;, placeholderText: &#x27;Choisissez un arrondissement, cherchez une envie ou laissez-nous choisir un café.&#x27;,
+    pickForMe: &#x27;Choisir un café&#x27;, clearDistrict: &#x27;Effacer le filtre&#x27;,
+    noStops: &#x27;Pas encore d’adresses ici&#x27;, noStopsText: &#x27;Essayez un autre arrondissement ou effacez les filtres.&#x27;,
+    noResults: &#x27;Aucun café ne correspond&#x27;, noResultsText: &#x27;Essayez un quartier, « terrasse », « historique » ou « espresso ».&#x27;,
+    address: &#x27;Adresse&#x27;, price: &#x27;Prix&#x27;, goodFor: &#x27;Idéal pour&#x27;, openMaps: &#x27;Ouvrir dans Google Maps&#x27;, close: &#x27;Fermer&#x27;,
+    work: &#x27;Ordinateurs bienvenus&#x27;, noWork: &#x27;Pause décontractée&#x27;, terrace: &#x27;Terrasse&#x27;, sourceLabel: &#x27;Source&#x27;,
+    menuKicker: &#x27;PARIS · CARTE DES CAFÉS&#x27;, menuTitle: &#x27;Carte des cafés&#x27;, menuSubtitle: &#x27;Choisissez un café pour découvrir sa spécialité et sa catégorie.&#x27;,
+    specialty: &#x27;Spécialité&#x27;, view: &#x27;Voir&#x27;, viewCafe: &#x27;Voir la page du café&#x27;, backToMenu: &#x27;Retour au menu&#x27;, categories: &#x27;Catégories&#x27;, openMenu: &#x27;Ouvrir la carte des cafés&#x27;, selectDistrict: &#x27;Choisissez un arrondissement&#x27;,
+    nearSuccess: &#x27;Cafés triés par distance&#x27;, nearError: &#x27;La localisation est indisponible. Autorisez l’accès à la localisation dans votre navigateur puis réessayez.&#x27;, nearPermission: &#x27;L’accès à la localisation a été refusé. Autorisez-le dans les réglages du navigateur puis réessayez.&#x27;, nearTimeout: &#x27;La localisation a expiré. Réessayez.&#x27;,
+    showing: n =&gt; `${n} café${n === 1 ? &#x27;&#x27; : &#x27;s&#x27;}`,
+    km: n =&gt; `à ${n &lt; 10 ? n.toFixed(1) : Math.round(n)} km`,
+    legend: [&#x27;Pas d’adresse&#x27;, &#x27;1–2 adresses&#x27;, &#x27;3–4 adresses&#x27;, &#x27;5+ adresses&#x27;],
+    tag: { &#x27;specialty coffee&#x27;: &#x27;Specialty&#x27;, &#x27;work-friendly&#x27;: &#x27;Pour travailler&#x27;, &#x27;hidden gem&#x27;: &#x27;Pépite&#x27;, &#x27;historic&#x27;: &#x27;Historique&#x27;, &#x27;terrace&#x27;: &#x27;Terrasse&#x27;, &#x27;pastries&#x27;: &#x27;Pâtisseries&#x27;, &#x27;cozy&#x27;: &#x27;Cosy&#x27;, &#x27;brunch&#x27;: &#x27;Brunch&#x27;, &#x27;literary&#x27;: &#x27;Littéraire&#x27;, &#x27;iconic&#x27;: &#x27;Iconique&#x27;, &#x27;classic&#x27;: &#x27;Classique&#x27;, &#x27;roaster&#x27;: &#x27;Torréfacteur&#x27;, &#x27;instagrammable&#x27;: &#x27;Instagrammable&#x27;, &#x27;unique&#x27;: &#x27;Original&#x27;, &#x27;neighbourhood&#x27;: &#x27;De quartier&#x27; }
+  }
+};
+
+const isCozyCafe = cafe =&gt; [...(cafe.vibe || []), ...(cafe.tags || [])].some(tag =&gt; /cozy|relaxed|quiet|intimate|hidden gem/i.test(tag));
+
+const FILTERS = [
+  { id: &#x27;all&#x27;, test: () =&gt; true },
+  { id: &#x27;historic&#x27;, test: c =&gt; c.era === &#x27;historic&#x27; },
+  { id: &#x27;modern&#x27;, test: c =&gt; c.era === &#x27;modern&#x27; || (c.tags || []).some(t =&gt; /specialty|roaster|pour-over|cold brew/i.test(t)) },
+  { id: &#x27;work&#x27;, test: c =&gt; c.work_friendly },
+  { id: &#x27;terrace&#x27;, test: c =&gt; c.terrace },
+  { id: &#x27;pastries&#x27;, test: c =&gt; [...(c.tags || []), ...(c.vibe || []), c.specialty].join(&#x27; &#x27;).match(/pastr|brunch|cake|chocolate/i) },
+  { id: &#x27;cozy&#x27;, test: isCozyCafe }
+];
+
+const state = { lang: &#x27;en&#x27;, filter: &#x27;all&#x27;, query: &#x27;&#x27;, arrondissement: null, near: null, modalId: null, sort: &#x27;recommended&#x27;, menuOpen: false, menuArrondissement: null };
+let lastFocusedElement = null;
+let lastMenuFocusedElement = null;
+let locating = false;
+const $ = id =&gt; document.getElementById(id);
+const arrNumber = cafe =&gt; parseInt(cafe.arrondissement, 10);
+const esc = value =&gt; String(value === null || value === undefined ? &#x27;&#x27; : value).replace(/[&amp;&lt;&gt;&#x27;&quot;]/g, ch =&gt; ({&#x27;&amp;&#x27;:&#x27;&amp;amp;&#x27;,&#x27;&lt;&#x27;:&#x27;&amp;lt;&#x27;,&#x27;&gt;&#x27;:&#x27;&amp;gt;&#x27;,&quot;&#x27;&quot;:&#x27;&amp;#39;&#x27;,&#x27;&quot;&#x27;:&#x27;&amp;quot;&#x27;}[ch]));
+const norm = value =&gt; String(value === null || value === undefined ? &#x27;&#x27; : value).toLowerCase().normalize(&#x27;NFD&#x27;).replace(/[\u0300-\u036f]/g, &#x27;&#x27;);
+const t = () =&gt; T[state.lang];
+
+function tagLabel(tag) {
+  const key = String(tag).toLowerCase();
+  return t().tag[key] || tag;
+}
+
+function badges(cafe, limit = 3) {
+  const items = [];
+  items.push(`&lt;span class=&quot;tag ${cafe.era}&quot;&gt;${cafe.era === &#x27;historic&#x27; ? t().historic : t().modern}&lt;/span&gt;`);
+  [...(cafe.vibe || []), ...(cafe.tags || [])].forEach(tag =&gt; {
+    if (items.length &gt;= limit) return;
+    const label = tagLabel(tag);
+    if (!items.some(item =&gt; item.includes(`&gt;${esc(label)}&lt;`))) items.push(`&lt;span class=&quot;tag neutral&quot;&gt;${esc(label)}&lt;/span&gt;`);
+  });
+  return items.slice(0, limit).join(&#x27;&#x27;);
+}
+
+function matchesQuery(cafe) {
+  if (!state.query) return true;
+  const tags = [...(cafe.tags || []), ...(cafe.vibe || [])];
+  const translatedTags = [];
+  tags.forEach(tag =&gt; {
+    const key = String(tag).toLowerCase();
+    if (T.en.tag[key]) translatedTags.push(T.en.tag[key]);
+    if (T.fr.tag[key]) translatedTags.push(T.fr.tag[key]);
+  });
+  const haystack = norm([
+    cafe.name, cafe.neighbourhood, cafe.address, cafe.specialty, cafe.era,
+    ...tags, ...translatedTags, T.en.historic, T.en.modern, T.fr.historic, T.fr.modern
+  ].join(&#x27; &#x27;));
+  return norm(state.query).split(/\s+/).filter(Boolean).every(word =&gt; haystack.includes(word));
+}
+
+function baseFiltered() {
+  const filter = FILTERS.find(item =&gt; item.id === state.filter) || FILTERS[0];
+  return CAFES.filter(cafe =&gt; filter.test(cafe) &amp;&amp; matchesQuery(cafe));
+}
+
+function filteredCafes(ignoreArrondissement = false) {
+  let list = baseFiltered();
+  if (!ignoreArrondissement &amp;&amp; state.arrondissement !== null) list = list.filter(cafe =&gt; arrNumber(cafe) === state.arrondissement);
+  if (state.near) {
+    list = [...list].sort((a, b) =&gt; distance(state.near, a) - distance(state.near, b));
+  } else if (state.sort === &#x27;name&#x27;) {
+    list = [...list].sort((a, b) =&gt; a.name.localeCompare(b.name));
+  } else if (state.sort === &#x27;historic&#x27; || state.sort === &#x27;modern&#x27;) {
+    list = [...list].sort((a, b) =&gt; a.era === state.sort ? -1 : b.era === state.sort ? 1 : 0);
+  }
+  return list;
+}
+
+function distance(from, cafe) {
+  const rad = Math.PI / 180;
+  const dLat = (cafe.lat - from.lat) * rad;
+  const dLon = (cafe.lon - from.lon) * rad;
+  const a = Math.sin(dLat / 2) ** 2 + Math.cos(from.lat * rad) * Math.cos(cafe.lat * rad) * Math.sin(dLon / 2) ** 2;
+  return 6371 * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+}
+
+function mapsUrl(cafe) {
+  const query = cafe.map_query || `${cafe.name}, ${cafe.address}`;
+  return &#x27;https://www.google.com/maps/search/?api=1&amp;query=&#x27; + encodeURIComponent(query);
+}
+
+function renderFilters() {
+  $(&#x27;filters&#x27;).innerHTML = FILTERS.map(filter =&gt; {
+    const count = CAFES.filter(filter.test).length;
+    return `&lt;button type=&quot;button&quot; class=&quot;chip ${state.filter === filter.id ? &#x27;active&#x27; : &#x27;&#x27;}&quot; data-filter=&quot;${filter.id}&quot; aria-pressed=&quot;${state.filter === filter.id}&quot;&gt;${esc(t().filters[filter.id])}&lt;span class=&quot;chip-count&quot;&gt;${count}&lt;/span&gt;&lt;/button&gt;`;
+  }).join(&#x27;&#x27;);
+  $(&#x27;searchInput&#x27;).placeholder = t().search;
+  $(&#x27;searchInput&#x27;).setAttribute(&#x27;aria-label&#x27;, t().search);
+  $(&#x27;nearLabel&#x27;).textContent = locating ? t().locating : t().near;
+  $(&#x27;districtLabel&#x27;).textContent = t().districtLabel;
+  $(&#x27;districtSelect&#x27;).setAttribute(&#x27;aria-label&#x27;, t().districtLabel);
+  $(&#x27;districtSelect&#x27;).innerHTML = `&lt;option value=&quot;&quot;&gt;${esc(t().allDistricts)}&lt;/option&gt;` + Object.keys(DISTRICTS).map(n =&gt; `&lt;option value=&quot;${n}&quot;&gt;${esc(t().arrLong(Number(n)))} · ${esc(DISTRICTS[n].name)}&lt;/option&gt;`).join(&#x27;&#x27;);
+  $(&#x27;districtSelect&#x27;).value = state.arrondissement === null ? &#x27;&#x27; : String(state.arrondissement);
+  $(&#x27;clearFiltersBtn&#x27;).textContent = t().clearFilters;
+  $(&#x27;clearFiltersBtn&#x27;).hidden = state.filter === &#x27;all&#x27; &amp;&amp; !state.query &amp;&amp; state.arrondissement === null &amp;&amp; state.sort === &#x27;recommended&#x27;;
+  $(&#x27;sortLabel&#x27;).textContent = t().sort;
+  $(&#x27;sortSelect&#x27;).setAttribute(&#x27;aria-label&#x27;, t().sort);
+  $(&#x27;sortSelect&#x27;).innerHTML = `&lt;option value=&quot;recommended&quot;&gt;${esc(t().sortRecommended)}&lt;/option&gt;&lt;option value=&quot;name&quot;&gt;${esc(t().sortName)}&lt;/option&gt;&lt;option value=&quot;historic&quot;&gt;${esc(t().sortHistoric)}&lt;/option&gt;&lt;option value=&quot;modern&quot;&gt;${esc(t().sortModern)}&lt;/option&gt;`;
+  $(&#x27;sortSelect&#x27;).value = state.sort;
+}
+
+function renderHeader() {
+  $(&#x27;eyebrow&#x27;).textContent = t().eyebrow;
+  $(&#x27;pageTitle&#x27;).innerHTML = t().title;
+  $(&#x27;pageSubtitle&#x27;).textContent = t().subtitle;
+  $(&#x27;surpriseLabel&#x27;).textContent = t().surprise;
+  $(&#x27;nearLabel&#x27;).textContent = locating ? t().locating : t().near;
+  $(&#x27;mapTitle&#x27;).textContent = t().mapTitle;
+  $(&#x27;mapSubtitle&#x27;).textContent = t().mapSubtitle;
+  $(&#x27;mapHint&#x27;).textContent = t().mapHint;
+  $(&#x27;allTitle&#x27;).textContent = t().allTitle;
+  $(&#x27;allSubtitle&#x27;).textContent = t().allSubtitle;
+  $(&#x27;cafeGrid&#x27;).setAttribute(&#x27;aria-label&#x27;, t().allTitle);
+  $(&#x27;carouselPrev&#x27;).setAttribute(&#x27;aria-label&#x27;, t().previousCafes);
+  $(&#x27;carouselPrev&#x27;).title = t().previousCafes;
+  $(&#x27;carouselNext&#x27;).setAttribute(&#x27;aria-label&#x27;, t().nextCafes);
+  $(&#x27;carouselNext&#x27;).title = t().nextCafes;
+  $(&#x27;guideTitle&#x27;).textContent = t().guideTitle;
+  $(&#x27;guideSubtitle&#x27;).textContent = t().guideSubtitle;
+  $(&#x27;historicTitle&#x27;).textContent = t().historicTitle;
+  $(&#x27;historicText&#x27;).textContent = t().historicText;
+  $(&#x27;modernTitle&#x27;).textContent = t().modernTitle;
+  $(&#x27;modernText&#x27;).textContent = t().modernText;
+  $(&#x27;historicGuideBtn&#x27;).textContent = t().viewHistoric;
+  $(&#x27;modernGuideBtn&#x27;).textContent = t().viewModern;
+  $(&#x27;historicCount&#x27;).textContent = `${CAFES.filter(cafe =&gt; cafe.era === &#x27;historic&#x27;).length} ${t().historicCollection}`;
+  $(&#x27;modernCount&#x27;).textContent = `${CAFES.filter(cafe =&gt; cafe.era === &#x27;modern&#x27;).length} ${t().modernCollection}`;
+  $(&#x27;footerNote&#x27;).textContent = t().footer;
+  $(&#x27;sourceCard&#x27;).innerHTML = t().source;
+  $(&#x27;menuKicker&#x27;).textContent = t().menuKicker;
+  $(&#x27;menuTitle&#x27;).textContent = t().menuTitle;
+  $(&#x27;menuSubtitle&#x27;).textContent = t().menuSubtitle;
+  $(&#x27;menuClose&#x27;).setAttribute(&#x27;aria-label&#x27;, t().close);
+  document.querySelector(&#x27;.skip-link&#x27;).textContent = t().skip;
+  const covered = new Set(CAFES.map(arrNumber)).size;
+  $(&#x27;coverageNote&#x27;).textContent = t().coverage(covered);
+  document.documentElement.lang = state.lang;
+  $(&#x27;btn-en&#x27;).classList.toggle(&#x27;active&#x27;, state.lang === &#x27;en&#x27;);
+  $(&#x27;btn-fr&#x27;).classList.toggle(&#x27;active&#x27;, state.lang === &#x27;fr&#x27;);
+  $(&#x27;btn-en&#x27;).setAttribute(&#x27;aria-pressed&#x27;, state.lang === &#x27;en&#x27;);
+  $(&#x27;btn-fr&#x27;).setAttribute(&#x27;aria-pressed&#x27;, state.lang === &#x27;fr&#x27;);
+}
+
+function hexColor(count) {
+  return count === 0 ? &#x27;#f4eee6&#x27; : &#x27;#fff9f0&#x27;;
+}
+
+function svgEl(tag, attrs) {
+  const el = document.createElementNS(&#x27;http://www.w3.org/2000/svg&#x27;, tag);
+  Object.entries(attrs).forEach(([key, value]) =&gt; el.setAttribute(key, value));
+  return el;
+}
+
+function svgText(text, attrs) {
+  const el = svgEl(&#x27;text&#x27;, attrs);
+  el.textContent = text;
+  return el;
+}
+
+function hexCenter(c, r) {
+  const R = 50, W = R * Math.sqrt(3), SX = 82, SY = 52;
+  return [c * W + (r % 2 === 1 ? W / 2 : 0) + SX, r * 100 * .75 + SY];
+}
+
+function hexPath(cx, cy, cr = 9) {
+  const R = 50;
+  const pts = Array.from({ length: 6 }, (_, i) =&gt; {
+    const a = Math.PI / 180 * (60 * i - 90);
+    return [cx + R * Math.cos(a), cy + R * Math.sin(a)];
+  });
+  let d = &#x27;&#x27;;
+  for (let i = 0; i &lt; 6; i++) {
+    const cur = pts[i], prev = pts[(i + 5) % 6], next = pts[(i + 1) % 6];
+    const ip = [prev[0] - cur[0], prev[1] - cur[1]], il = Math.hypot(...ip);
+    const op = [next[0] - cur[0], next[1] - cur[1]], ol = Math.hypot(...op);
+    const s = [cur[0] + cr * ip[0] / il, cur[1] + cr * ip[1] / il];
+    const e = [cur[0] + cr * op[0] / ol, cur[1] + cr * op[1] / ol];
+    d += i === 0 ? `M ${s[0].toFixed(1)},${s[1].toFixed(1)} ` : `L ${s[0].toFixed(1)},${s[1].toFixed(1)} `;
+    d += `Q ${cur[0].toFixed(1)},${cur[1].toFixed(1)} ${e[0].toFixed(1)},${e[1].toFixed(1)} `;
+  }
+  return d + &#x27;Z&#x27;;
+}
+
+function renderMap() {
+  const counts = {};
+  baseFiltered().forEach(cafe =&gt; { const n = arrNumber(cafe); counts[n] = (counts[n] || 0) + 1; });
+  const g = $(&#x27;hexG&#x27;);
+  g.innerHTML = &#x27;&#x27;;
+  Object.entries(POS).forEach(([num, [c, r]]) =&gt; {
+    const n = parseInt(num, 10), count = counts[n] || 0, [cx, cy] = hexCenter(c, r);
+    const districtCafes = baseFiltered().filter(cafe =&gt; arrNumber(cafe) === n);
+    const hasHistoric = districtCafes.some(cafe =&gt; cafe.era === &#x27;historic&#x27;);
+    const hasModern = districtCafes.some(cafe =&gt; cafe.era === &#x27;modern&#x27;);
+    const hasCozy = districtCafes.some(isCozyCafe);
+    const group = svgEl(&#x27;g&#x27;, { &#x27;class&#x27;: `arr-hex ${state.arrondissement === n ? &#x27;active&#x27; : &#x27;&#x27;} ${hasHistoric ? &#x27;has-historic&#x27; : &#x27;&#x27;}`, &#x27;data-n&#x27;: n, tabindex: &#x27;0&#x27;, role: &#x27;button&#x27;, &#x27;aria-label&#x27;: `${t().arrLong(n)}: ${t().stops(count)}` });
+    group.appendChild(svgEl(&#x27;path&#x27;, { d: hexPath(cx, cy), fill: hexColor(count) }));
+    const icon = svgEl(&#x27;text&#x27;, { &#x27;class&#x27;: &#x27;arr-icon&#x27;, x: cx, y: cy - 28 });
+    const categoryIcons = [hasHistoric ? &#x27;♨&#x27; : &#x27;&#x27;, hasModern ? &#x27;✦&#x27; : &#x27;&#x27;, hasCozy ? &#x27;☕&#x27; : &#x27;&#x27;].filter(Boolean);
+    icon.textContent = count ? categoryIcons.join(&#x27; &#x27;) : &#x27;·&#x27;;
+    group.appendChild(icon);
+    group.appendChild(svgText(t().arr(n), { &#x27;class&#x27;: &#x27;arr-num&#x27;, x: cx, y: cy - 9 }));
+    const short = DISTRICTS[n].short.length &gt; 13 ? DISTRICTS[n].short.substring(0, 12) + &#x27;…&#x27; : DISTRICTS[n].short;
+    const badgeW = Math.min(short.length * 5.1 + 10, 83);
+    group.appendChild(svgEl(&#x27;rect&#x27;, { &#x27;class&#x27;: &#x27;arr-sub-badge&#x27;, x: cx - badgeW / 2, y: cy + 3, width: badgeW, height: 13, rx: 4, &#x27;pointer-events&#x27;: &#x27;none&#x27; }));
+    group.appendChild(svgText(short, { &#x27;class&#x27;: &#x27;arr-sub&#x27;, x: cx, y: cy + 11 }));
+    if (count) {
+      group.appendChild(svgEl(&#x27;circle&#x27;, { &#x27;class&#x27;: &#x27;arr-count-badge&#x27;, cx: cx + 30, cy: cy - 28, r: 9, &#x27;pointer-events&#x27;: &#x27;none&#x27; }));
+      group.appendChild(svgText(count, { &#x27;class&#x27;: &#x27;arr-count&#x27;, x: cx + 30, y: cy - 28 }));
+    }
+    group.addEventListener(&#x27;click&#x27;, () =&gt; openArrondissementMenu(n));
+    group.addEventListener(&#x27;keydown&#x27;, event =&gt; { if (event.key === &#x27;Enter&#x27; || event.key === &#x27; &#x27;) { event.preventDefault(); openArrondissementMenu(n); } });
+    g.appendChild(group);
+  });
+  $(&#x27;legend&#x27;).innerHTML = `&lt;span class=&quot;legend-item&quot;&gt;♨ ${esc(t().historic)}&lt;/span&gt;&lt;span class=&quot;legend-item&quot;&gt;✦ ${esc(t().modern)}&lt;/span&gt;&lt;span class=&quot;legend-item&quot;&gt;☕ ${esc(t().filters.cozy)}&lt;/span&gt;`;
+  const count = filteredCafes().length;
+  $(&#x27;resultCount&#x27;).textContent = t().showing(count);
+  const openButton = $(&#x27;openMenuBtn&#x27;);
+  openButton.disabled = state.arrondissement === null;
+  openButton.textContent = state.arrondissement === null ? t().selectDistrict : `${t().openMenu} →`;
+}
+
+function renderInfo() {
+  if (state.arrondissement === null) {
+    $(&#x27;infoCard&#x27;).innerHTML = `&lt;div class=&quot;placeholder&quot;&gt;&lt;div class=&quot;placeholder-icon&quot; aria-hidden=&quot;true&quot;&gt;☕&lt;/div&gt;&lt;h3&gt;${esc(t().placeholderTitle)}&lt;/h3&gt;&lt;p&gt;${esc(t().placeholderText)}&lt;/p&gt;&lt;button class=&quot;btn primary&quot; type=&quot;button&quot; data-action=&quot;surprise&quot;&gt;${esc(t().pickForMe)}&lt;/button&gt;&lt;/div&gt;`;
+    return;
+  }
+  const n = state.arrondissement;
+  const list = baseFiltered().filter(cafe =&gt; arrNumber(cafe) === n);
+  const historic = list.filter(cafe =&gt; cafe.era === &#x27;historic&#x27;).length;
+  const header = `&lt;div class=&quot;info-header&quot;&gt;&lt;div class=&quot;num-badge&quot; style=&quot;background:${hexColor(list.length)}&quot;&gt;${esc(t().arr(n))}&lt;/div&gt;&lt;div class=&quot;info-title&quot;&gt;&lt;h3&gt;${esc(t().arrLong(n))}&lt;/h3&gt;&lt;div class=&quot;dist&quot;&gt;${esc(DISTRICTS[n].name)}&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;info-meta&quot;&gt;${esc(t().stops(list.length))} · ${historic} ${esc(t().historic.toLowerCase())} · ${list.length - historic} ${esc(t().modern.toLowerCase())}&lt;/div&gt;`;
+  if (!list.length) {
+    const hasDistrictCafes = CAFES.some(cafe =&gt; arrNumber(cafe) === n);
+    const title = hasDistrictCafes ? t().noResults : t().noStops;
+    const message = hasDistrictCafes ? t().noResultsText : t().noStopsText;
+    const action = hasDistrictCafes ? &#x27;clear-filters&#x27; : &#x27;clear-district&#x27;;
+    const actionLabel = hasDistrictCafes ? t().clearFilters : t().clearDistrict;
+    $(&#x27;infoCard&#x27;).innerHTML = header + `&lt;div class=&quot;empty-state&quot;&gt;&lt;strong&gt;${esc(title)}&lt;/strong&gt;${esc(message)}&lt;br&gt;&lt;br&gt;&lt;button class=&quot;btn&quot; type=&quot;button&quot; data-action=&quot;${action}&quot;&gt;${esc(actionLabel)}&lt;/button&gt;&lt;/div&gt;`;
+    return;
+  }
+  $(&#x27;infoCard&#x27;).innerHTML = header + `&lt;div class=&quot;info-menu-action&quot;&gt;&lt;button class=&quot;btn primary&quot; type=&quot;button&quot; data-action=&quot;open-menu&quot;&gt;${esc(t().openMenu)}&lt;/button&gt;&lt;/div&gt;&lt;div class=&quot;tip-box&quot;&gt;${esc(state.lang === &#x27;fr&#x27; ? &#x27;Les horaires peuvent varier selon le jour. Vérifiez avant de vous déplacer.&#x27; : &#x27;Hours can vary by day. Check before you head over.&#x27;)}&lt;/div&gt;`;
+}
+
+function renderMenu() {
+  const n = state.menuArrondissement;
+  if (n === null) return;
+  const list = baseFiltered().filter(cafe =&gt; arrNumber(cafe) === n);
+  const items = list.map(cafe =&gt; `&lt;button class=&quot;menu-item&quot; type=&quot;button&quot; data-id=&quot;${cafe.id}&quot; aria-label=&quot;${esc(cafe.name)}, ${esc(t().viewCafe)}&quot;&gt;&lt;span class=&quot;menu-item-head&quot;&gt;&lt;span class=&quot;menu-item-name&quot;&gt;${esc(cafe.name)}&lt;/span&gt;&lt;span class=&quot;menu-dots&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;span class=&quot;menu-price&quot;&gt;${esc(cafe.price)}&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;menu-categories&quot;&gt;${badges(cafe, 2)}&lt;/span&gt;&lt;span class=&quot;menu-item-action&quot; aria-hidden=&quot;true&quot;&gt;${esc(t().view)} →&lt;/span&gt;&lt;/button&gt;`).join(&#x27;&#x27;);
+  const hasDistrictCafes = CAFES.some(cafe =&gt; arrNumber(cafe) === n);
+  const emptyTitle = hasDistrictCafes ? t().noResults : t().noStops;
+  const emptyMessage = hasDistrictCafes ? t().noResultsText : t().noStopsText;
+  const emptyAction = hasDistrictCafes ? &#x27;clear-filters&#x27; : &#x27;clear-district&#x27;;
+  const emptyLabel = hasDistrictCafes ? t().clearFilters : t().clearDistrict;
+  $(&#x27;menuContent&#x27;).innerHTML = `&lt;div class=&quot;menu-district&quot;&gt;&lt;div&gt;&lt;h3&gt;${esc(t().arrLong(n))}&lt;/h3&gt;&lt;p class=&quot;menu-neighbourhood&quot;&gt;${esc(DISTRICTS[n].name)}&lt;/p&gt;&lt;/div&gt;&lt;span&gt;${esc(t().stops(list.length))}&lt;/span&gt;&lt;/div&gt;${list.length ? `&lt;div class=&quot;menu-list&quot;&gt;${items}&lt;/div&gt;` : `&lt;div class=&quot;menu-empty&quot;&gt;&lt;strong&gt;${esc(emptyTitle)}&lt;/strong&gt;${esc(emptyMessage)}&lt;br&gt;&lt;br&gt;&lt;button class=&quot;btn&quot; type=&quot;button&quot; data-action=&quot;${emptyAction}&quot;&gt;${esc(emptyLabel)}&lt;/button&gt;&lt;/div&gt;`}&lt;p class=&quot;menu-footnote&quot;&gt;${esc(t().categories)} · ${esc(t().modern)} · ${esc(t().filters.cozy)} · ${esc(t().historic)}&lt;/p&gt;`;
+}
+
+function openArrondissementMenu(n) {
+  selectArrondissement(n, false);
+  if (state.menuOpen) {
+    state.menuArrondissement = n;
+    renderMenu();
+    return;
+  }
+  lastMenuFocusedElement = document.activeElement;
+  state.menuOpen = true;
+  state.menuArrondissement = n;
+  renderMenu();
+  $(&#x27;menuBackdrop&#x27;).classList.add(&#x27;open&#x27;);
+  document.body.style.overflow = &#x27;hidden&#x27;;
+  $(&#x27;menuClose&#x27;).focus();
+}
+
+function closeMenu() {
+  if (!state.menuOpen) return;
+  if (state.modalId !== null) closeModal();
+  state.menuOpen = false;
+  state.menuArrondissement = null;
+  $(&#x27;menuBackdrop&#x27;).classList.remove(&#x27;open&#x27;);
+  if (state.modalId === null) document.body.style.overflow = &#x27;&#x27;;
+  if (lastMenuFocusedElement &amp;&amp; typeof lastMenuFocusedElement.focus === &#x27;function&#x27;) lastMenuFocusedElement.focus();
+  lastMenuFocusedElement = null;
+}
+
+function cafeCard(cafe) {
+  const dist = state.near ? `&lt;span class=&quot;distance&quot;&gt;${esc(t().km(distance(state.near, cafe)))}&lt;/span&gt;` : `&lt;span&gt;${esc(cafe.neighbourhood)}&lt;/span&gt;`;
+  return `&lt;article class=&quot;cafe-card&quot; data-id=&quot;${cafe.id}&quot; tabindex=&quot;0&quot; role=&quot;button&quot; aria-label=&quot;${esc(cafe.name)}, ${esc(t().viewCafe)}&quot;&gt;&lt;div class=&quot;cafe-card-top&quot;&gt;&lt;h3&gt;${esc(cafe.name)}&lt;/h3&gt;&lt;span class=&quot;price&quot;&gt;${esc(cafe.price)}&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;spot-meta&quot;&gt;${badges(cafe, 2)}&lt;/div&gt;&lt;div class=&quot;cafe-card-bottom&quot;&gt;${dist}&lt;span class=&quot;arrow&quot; aria-hidden=&quot;true&quot;&gt;${esc(t().view)} ↗&lt;/span&gt;&lt;/div&gt;&lt;/article&gt;`;
+}
+
+function carouselStep() {
+  const grid = $(&#x27;cafeGrid&#x27;);
+  const card = grid.querySelector(&#x27;.cafe-card&#x27;);
+  if (!card) return 0;
+  const gap = parseFloat(getComputedStyle(grid).gap) || 0;
+  return card.getBoundingClientRect().width + gap;
+}
+
+function updateCarouselControls() {
+  const grid = $(&#x27;cafeGrid&#x27;);
+  const cards = grid.querySelectorAll(&#x27;.cafe-card&#x27;);
+  $(&#x27;carouselControls&#x27;).hidden = cards.length === 0;
+  if (!cards.length) {
+    $(&#x27;carouselStatus&#x27;).textContent = &#x27;&#x27;;
+    return;
+  }
+  const step = carouselStep();
+  const gap = parseFloat(getComputedStyle(grid).gap) || 0;
+  const visible = step ? Math.max(1, Math.round((grid.clientWidth + gap) / step)) : cards.length;
+  const maxScroll = Math.max(0, grid.scrollWidth - grid.clientWidth);
+  const current = step ? Math.min(cards.length - 1, Math.max(0, Math.round(grid.scrollLeft / step))) : 0;
+  const end = Math.min(cards.length, current + visible);
+  $(&#x27;carouselStatus&#x27;).textContent = t().carouselRange(current + 1, end, cards.length);
+  $(&#x27;carouselPrev&#x27;).disabled = grid.scrollLeft &lt;= 1;
+  $(&#x27;carouselNext&#x27;).disabled = grid.scrollLeft &gt;= maxScroll - 1;
+}
+
+function scrollCarousel(direction) {
+  const grid = $(&#x27;cafeGrid&#x27;);
+  const step = carouselStep();
+  if (!step) return;
+  const reducedMotion = window.matchMedia(&#x27;(prefers-reduced-motion: reduce)&#x27;).matches;
+  grid.scrollBy({ left: direction * step, behavior: reducedMotion ? &#x27;auto&#x27; : &#x27;smooth&#x27; });
+}
+
+function renderGrid() {
+  const list = filteredCafes(true);
+  $(&#x27;allCount&#x27;).textContent = t().showing(list.length);
+  $(&#x27;cafeGrid&#x27;).innerHTML = list.length ? list.map(cafeCard).join(&#x27;&#x27;) : `&lt;div class=&quot;empty-state&quot;&gt;&lt;strong&gt;${esc(t().noResults)}&lt;/strong&gt;${esc(t().noResultsText)}&lt;/div&gt;`;
+  $(&#x27;cafeGrid&#x27;).scrollLeft = 0;
+  updateCarouselControls();
+}
+
+function renderAll() {
+  renderHeader();
+  renderFilters();
+  renderMap();
+  renderInfo();
+  renderGrid();
+  if (state.menuOpen) renderMenu();
+  if (state.modalId !== null) renderModal(state.modalId);
+}
+
+function selectArrondissement(n, toggle = true) {
+  state.arrondissement = toggle &amp;&amp; state.arrondissement === n ? null : n;
+  renderFilters();
+  renderMap();
+  renderInfo();
+  renderGrid();
+  if (state.arrondissement !== null &amp;&amp; window.innerWidth &lt; 721) $(&#x27;infoCard&#x27;).scrollIntoView({ behavior: &#x27;smooth&#x27;, block: &#x27;nearest&#x27; });
+}
+
+function setFilter(filter) {
+  state.filter = filter;
+  renderFilters();
+  renderMap();
+  renderInfo();
+  renderGrid();
+}
+
+function showCollection(filter) {
+  closeMenu();
+  state.filter = filter;
+  state.arrondissement = null;
+  state.query = &#x27;&#x27;;
+  state.sort = &#x27;recommended&#x27;;
+  $(&#x27;searchInput&#x27;).value = &#x27;&#x27;;
+  renderAll();
+  $(&#x27;cafeGrid&#x27;).scrollIntoView({ behavior: &#x27;smooth&#x27;, block: &#x27;start&#x27; });
+}
+
+function clearFilters() {
+  closeMenu();
+  state.filter = &#x27;all&#x27;;
+  state.arrondissement = null;
+  state.query = &#x27;&#x27;;
+  state.near = null;
+  state.sort = &#x27;recommended&#x27;;
+  $(&#x27;searchInput&#x27;).value = &#x27;&#x27;;
+  renderAll();
+}
+
+function renderModal(id) {
+  const cafe = CAFES[id];
+  if (!cafe) return;
+  state.modalId = id;
+  $(&#x27;modalContent&#x27;).className = &#x27;cafe-detail-page&#x27;;
+  const closeLabel = state.menuOpen ? t().backToMenu : t().close;
+  $(&#x27;modalContent&#x27;).innerHTML = `
+    &lt;div class=&quot;modal-kicker&quot;&gt;${esc(t().menuKicker)} · ${esc(t().arr(arrNumber(cafe)))}&lt;/div&gt;
+    &lt;h2 id=&quot;modalTitle&quot;&gt;${esc(cafe.name)}&lt;/h2&gt;
+    &lt;div class=&quot;modal-neighbourhood&quot;&gt;${esc(t().arrLong(arrNumber(cafe)))} · ${esc(cafe.neighbourhood)}&lt;/div&gt;
+    &lt;div class=&quot;specialty-large&quot;&gt;&lt;strong&gt;${esc(t().specialty)}:&lt;/strong&gt; ${esc(cafe.specialty)}&lt;/div&gt;
+    &lt;div class=&quot;detail-row&quot;&gt;&lt;strong&gt;${esc(t().address)}&lt;/strong&gt;&lt;span&gt;${esc(cafe.address)}&lt;/span&gt;&lt;/div&gt;
+    &lt;div class=&quot;detail-row&quot;&gt;&lt;strong&gt;${esc(t().price)}&lt;/strong&gt;&lt;span&gt;${esc(cafe.price)}&lt;/span&gt;&lt;/div&gt;
+    &lt;div class=&quot;detail-row&quot;&gt;&lt;strong&gt;${esc(t().goodFor)}&lt;/strong&gt;&lt;span&gt;${cafe.work_friendly ? esc(t().work) : esc(t().noWork)}${cafe.terrace ? ` · ${esc(t().terrace)}` : &#x27;&#x27;}&lt;/span&gt;&lt;/div&gt;
+    &lt;div class=&quot;modal-tags&quot;&gt;&lt;span class=&quot;modal-kicker&quot;&gt;${esc(t().categories)}&lt;/span&gt;${badges(cafe, 5)}&lt;/div&gt;
+    &lt;div class=&quot;modal-actions&quot;&gt;&lt;a class=&quot;btn primary&quot; href=&quot;${mapsUrl(cafe)}&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;${esc(t().openMaps)} ↗&lt;/a&gt;&lt;button class=&quot;btn&quot; type=&quot;button&quot; data-action=&quot;close-modal&quot;&gt;${esc(closeLabel)}&lt;/button&gt;&lt;/div&gt;
+    &lt;div class=&quot;source-note&quot;&gt;${esc(t().sourceLabel)}: ${esc(cafe.source || &#x27;Paris café guide&#x27;)}&lt;/div&gt;`;
+}
+
+function openModal(id) {
+  lastFocusedElement = document.activeElement;
+  renderModal(id);
+  $(&#x27;modalBackdrop&#x27;).classList.add(&#x27;open&#x27;);
+  document.body.style.overflow = &#x27;hidden&#x27;;
+  $(&#x27;modalClose&#x27;).focus();
+}
+
+function closeModal() {
+  state.modalId = null;
+  $(&#x27;modalBackdrop&#x27;).classList.remove(&#x27;open&#x27;);
+  if (!state.menuOpen) document.body.style.overflow = &#x27;&#x27;;
+  if (lastFocusedElement &amp;&amp; typeof lastFocusedElement.focus === &#x27;function&#x27;) lastFocusedElement.focus();
+  lastFocusedElement = null;
+}
+
+function showToast(message) {
+  $(&#x27;toast&#x27;).textContent = message;
+  $(&#x27;toast&#x27;).classList.add(&#x27;show&#x27;);
+  window.setTimeout(() =&gt; $(&#x27;toast&#x27;).classList.remove(&#x27;show&#x27;), 2800);
+}
+
+function surprise() {
+  const list = baseFiltered();
+  if (!list.length) { showToast(t().noResults); return; }
+  openModal(list[Math.floor(Math.random() * list.length)].id);
+}
+
+function setLang(lang) {
+  state.lang = lang;
+  renderAll();
+}
+
+$(&#x27;searchInput&#x27;).addEventListener(&#x27;input&#x27;, event =&gt; { state.query = event.target.value.trim(); renderFilters(); renderMap(); renderInfo(); renderGrid(); });
+$(&#x27;filters&#x27;).addEventListener(&#x27;click&#x27;, event =&gt; { const button = event.target.closest(&#x27;[data-filter]&#x27;); if (button) setFilter(button.dataset.filter); });
+$(&#x27;districtSelect&#x27;).addEventListener(&#x27;change&#x27;, event =&gt; {
+  const value = event.target.value;
+  if (value === &#x27;&#x27;) {
+    closeMenu();
+    state.arrondissement = null;
+    renderFilters(); renderMap(); renderInfo(); renderGrid();
+  } else {
+    openArrondissementMenu(Number(value));
+  }
+});
+$(&#x27;sortSelect&#x27;).addEventListener(&#x27;change&#x27;, event =&gt; { state.sort = event.target.value; renderFilters(); renderGrid(); });
+$(&#x27;carouselPrev&#x27;).addEventListener(&#x27;click&#x27;, () =&gt; scrollCarousel(-1));
+$(&#x27;carouselNext&#x27;).addEventListener(&#x27;click&#x27;, () =&gt; scrollCarousel(1));
+$(&#x27;cafeGrid&#x27;).addEventListener(&#x27;scroll&#x27;, updateCarouselControls, { passive: true });
+$(&#x27;cafeGrid&#x27;).addEventListener(&#x27;keydown&#x27;, event =&gt; {
+  if (event.key === &#x27;ArrowLeft&#x27;) { event.preventDefault(); scrollCarousel(-1); }
+  if (event.key === &#x27;ArrowRight&#x27;) { event.preventDefault(); scrollCarousel(1); }
+});
+window.addEventListener(&#x27;resize&#x27;, updateCarouselControls);
+$(&#x27;clearFiltersBtn&#x27;).addEventListener(&#x27;click&#x27;, clearFilters);
+$(&#x27;surpriseBtn&#x27;).addEventListener(&#x27;click&#x27;, surprise);
+$(&#x27;openMenuBtn&#x27;).addEventListener(&#x27;click&#x27;, () =&gt; { if (state.arrondissement !== null) openArrondissementMenu(state.arrondissement); });
+$(&#x27;modalClose&#x27;).addEventListener(&#x27;click&#x27;, closeModal);
+$(&#x27;modalBackdrop&#x27;).addEventListener(&#x27;click&#x27;, event =&gt; { if (event.target === $(&#x27;modalBackdrop&#x27;)) closeModal(); });
+$(&#x27;menuClose&#x27;).addEventListener(&#x27;click&#x27;, closeMenu);
+$(&#x27;menuBackdrop&#x27;).addEventListener(&#x27;click&#x27;, event =&gt; { if (event.target === $(&#x27;menuBackdrop&#x27;)) closeMenu(); });
+document.addEventListener(&#x27;keydown&#x27;, event =&gt; {
+  if (event.key === &#x27;Escape&#x27;) {
+    if (state.modalId !== null) { closeModal(); return; }
+    if (state.menuOpen) { closeMenu(); return; }
+  }
+  if (event.key !== &#x27;Tab&#x27;) return;
+  const container = state.modalId !== null ? $(&#x27;modalBackdrop&#x27;) : state.menuOpen ? $(&#x27;menuBackdrop&#x27;) : null;
+  if (!container) return;
+  const focusable = Array.from(container.querySelectorAll(&#x27;a[href], button:not([disabled]), [tabindex=&quot;0&quot;]&#x27;));
+  if (!focusable.length) return;
+  const first = focusable[0], last = focusable[focusable.length - 1];
+  if (event.shiftKey &amp;&amp; document.activeElement === first) { event.preventDefault(); last.focus(); }
+  else if (!event.shiftKey &amp;&amp; document.activeElement === last) { event.preventDefault(); first.focus(); }
+});
+document.addEventListener(&#x27;click&#x27;, event =&gt; {
+  const card = event.target.closest(&#x27;[data-id]&#x27;);
+  if (card) { openModal(Number(card.dataset.id)); return; }
+  const action = event.target.closest(&#x27;[data-action]&#x27;);
+  if (!action) return;
+  if (action.dataset.action === &#x27;surprise&#x27;) surprise();
+  if (action.dataset.action === &#x27;open-menu&#x27; &amp;&amp; state.arrondissement !== null) openArrondissementMenu(state.arrondissement);
+  if (action.dataset.action === &#x27;clear-filters&#x27;) clearFilters();
+  if (action.dataset.action === &#x27;clear-district&#x27;) { closeMenu(); state.arrondissement = null; renderFilters(); renderMap(); renderInfo(); renderGrid(); }
+  if (action.dataset.action === &#x27;close-modal&#x27;) closeModal();
+});
+document.addEventListener(&#x27;keydown&#x27;, event =&gt; {
+  const card = event.target.closest &amp;&amp; event.target.closest(&#x27;[data-id]&#x27;);
+  if (card &amp;&amp; (event.key === &#x27;Enter&#x27; || event.key === &#x27; &#x27;)) { event.preventDefault(); openModal(Number(card.dataset.id)); }
+});
+$(&#x27;nearMeBtn&#x27;).addEventListener(&#x27;click&#x27;, () =&gt; {
+  if (locating) return;
+  if (!navigator.geolocation || typeof navigator.geolocation.getCurrentPosition !== &#x27;function&#x27;) {
+    showToast(t().nearError);
+    return;
+  }
+  locating = true;
+  $(&#x27;nearMeBtn&#x27;).disabled = true;
+  $(&#x27;nearLabel&#x27;).textContent = t().locating;
+  const finish = () =&gt; {
+    locating = false;
+    $(&#x27;nearMeBtn&#x27;).disabled = false;
+    $(&#x27;nearLabel&#x27;).textContent = t().near;
+  };
+  navigator.geolocation.getCurrentPosition(position =&gt; {
+    state.near = { lat: position.coords.latitude, lon: position.coords.longitude };
+    finish();
+    renderMap(); renderInfo(); renderGrid();
+    showToast(t().nearSuccess);
+  }, error =&gt; {
+    finish();
+    const message = error &amp;&amp; error.code === 1 ? t().nearPermission : error &amp;&amp; error.code === 3 ? t().nearTimeout : t().nearError;
+    showToast(message);
+  }, { enableHighAccuracy: true, timeout: 8000, maximumAge: 60000 });
+});
+
+document.querySelectorAll(&#x27;[data-guide]&#x27;).forEach(button =&gt; {
+  button.addEventListener(&#x27;click&#x27;, () =&gt; showCollection(button.dataset.guide));
+});
+
+renderAll();
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+" title="Menu Paris font preview"></iframe>
+  </section>
+</main>
+<div class="note">Preview only. Use the scrollbars inside each preview. No changes were made to index.html or cafes.json.</div>
+</body>
+</html>
