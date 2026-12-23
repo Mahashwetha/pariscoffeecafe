@@ -57,10 +57,3 @@ The research snapshot used web search, popular Paris coffee guides, official caf
 - [OpenStreetMap / Nominatim](https://nominatim.openstreetmap.org/) — current venue name, address, and coordinate cross-checks
 
 Details should be checked with the venue before visiting, especially for opening hours and temporary closures.
-
-## Venue verification snapshot — 2026-12-23
-
-- **Café Ella:** the [official hours page](https://cafeella.fr/horaires.php) lists Monday–Friday 07:00–01:00 and Saturday–Sunday 08:00–01:00.
-- **Onoul Coffee Shop:** the [Fooding listing](https://lefooding.com/en/shops/onoul) lists 11:00–18:00 and closure on Sundays and Mondays.
-- **Café Templier:** third-party listings suggest weekday hours and weekend closure, but no official hours page was found; confirm directly with the venue.
-- Other venues have not been independently re-verified in this pass. No venue was marked closed without sufficient evidence.
