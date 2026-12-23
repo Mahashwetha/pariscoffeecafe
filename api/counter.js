@@ -8,7 +8,7 @@ export default async function handler(req, res) {
   try {
     const readRes  = await fetch(`${BASE}/latest`, { headers: heads });
     const readData = await readRes.json();
-    const visits   = readData?.record?.visits ?? readData?.visits ?? 50;
+    const visits   = readData?.record?.visits ?? readData?.visits ?? 3;
 
     if (readOnly) {
       return res.status(200).json({ visits });
