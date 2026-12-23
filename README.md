@@ -9,16 +9,6 @@ An interactive, dependency-free guide to **traditional and modern coffee places 
 
 The café guide itself has no framework, package install, or build step required.
 
-## Visitor counter
-
-The coffee-themed badge borrows the cherry blossom map’s 24-hour visit-counter pattern:
-
-- `api/counter.js` is a Vercel-compatible serverless function using JSONBin storage.
-- Set the `JSONBIN_BIN_ID` and `JSONBIN_KEY` environment variables to a JSONBin bin for this website. Do not commit these credentials.
-- Deploy `index.html` and `api/counter.js` to a serverless host to enable the live count.
-- A browser increments the count once every 24 hours; subsequent visits use the read-only endpoint.
-- Local preview or a host without the API shows `50+` as a fallback.
-
 ## Features
 
 - Hex map of all 20 Paris arrondissements, with a saved coffee stop in every district.
