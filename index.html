@@ -172,6 +172,9 @@ h1 em { color: var(--caramel); font-weight: 400; }
 .chip.active { background: var(--sage); border-color: var(--sage); color: white; }
 .map-heading { display: flex; justify-content: space-between; align-items: start; gap: 12px; margin-bottom: 8px; }
 .map-heading[hidden], .legend[hidden] { display: none !important; }
+html[lang="en"] #frMapText { display: none; }
+.fr-map-title { font-family: var(--serif); font-size: 38px; font-weight: 700; font-variant: small-caps; fill: #211c18; text-anchor: middle; }
+.fr-map-legend { font-family: var(--sans); font-size: 16px; fill: #211c18; }
 .map-heading h2 { font-size: 21px; margin-bottom: 3px; letter-spacing: -.02em; }
 .map-heading p { color: var(--muted); font-size: 12px; margin-bottom: 0; }
 .count-pill { white-space: nowrap; color: var(--sage); background: var(--sage-soft); border-radius: 999px; padding: 5px 9px; font-size: 11px; font-weight: 800; }
@@ -616,6 +619,20 @@ h1 em { color: var(--caramel); font-style: italic; font-weight: 400; }
             <path d="M 753 485 L 812.2 516 L 812.2 578 L 753 609 L 693.8 578 L 693.8 516 Z" fill="#f9f5e9" stroke="#4a403a" stroke-width="1.5"/>
             <path d="M 753 485 L 812.2 516 L 812.2 578 L 753 609 L 693.8 578 L 693.8 516 Z" transform="translate(753 547) scale(.90) translate(-753 -547)" fill="none" stroke="#4a403a" stroke-width="1"/>
           </g>
+          <!-- French wording over the English text baked into the map artwork. -->
+          <g id="frMapText" pointer-events="none">
+            <defs><filter id="frMapSoft" x="-5%" y="-30%" width="110%" height="160%"><feGaussianBlur stdDeviation="2"/></filter></defs>
+            <g filter="url(#frMapSoft)">
+              <rect x="264" y="36" width="624" height="50" fill="#faf6ec"/>
+              <rect x="452" y="96" width="72" height="24" fill="#faf6ed"/>
+              <rect x="565" y="96" width="75" height="24" fill="#faf6ed"/>
+              <rect x="683" y="96" width="52" height="24" fill="#faf6ed"/>
+            </g>
+            <text class="fr-map-title" x="576" y="74">Choisissez un arrondissement</text>
+            <text class="fr-map-legend" x="454" y="114">Classique</text>
+            <text class="fr-map-legend" x="567" y="114">Moderne</text>
+            <text class="fr-map-legend" x="685" y="114">Cosy</text>
+          </g>
           <g id="hexG"></g>
         </svg>
       </div>
@@ -717,7 +734,7 @@ const DISTRICTS = {
   2: { name: 'Bourse', short: 'Bourse' },
   3: { name: 'Temple', short: 'Marais' },
   4: { name: 'Hôtel-de-Ville', short: 'Hôtel-de-Ville' },
-  5: { name: 'Panthéon', short: 'Latin Quarter' },
+  5: { name: 'Panthéon', short: 'Latin Quarter', shortFr: 'Quartier latin' },
   6: { name: 'Luxembourg', short: 'St-Germain' },
   7: { name: 'Palais-Bourbon', short: 'Rue Cler' },
   8: { name: 'Élysée', short: 'Madeleine' },
@@ -1080,7 +1097,7 @@ function renderMap() {
       group.appendChild(svgText('·', { 'class': 'arr-category-icon', x: cx, y: iconY, 'aria-hidden': 'true' }));
     }
     group.appendChild(svgText(t().arr(n), { 'class': 'arr-number', x: cx, y: cy - 10, 'aria-hidden': 'true' }));
-    const label = DISTRICTS[n].short;
+    const label = (state.lang === 'fr' && DISTRICTS[n].shortFr) || DISTRICTS[n].short;
     const labelWidth = Math.min(Math.max(label.length * 6.2 + 14, 44), 108);
     group.appendChild(svgEl('rect', { x: cx - labelWidth / 2, y: cy + 12, width: labelWidth, height: 20, rx: 4, fill: '#fffaf0', stroke: '#4a403a', 'stroke-width': 1, 'pointer-events': 'none', 'aria-hidden': 'true' }));
     group.appendChild(svgText(label, { 'class': 'arr-label', x: cx, y: cy + 22, 'aria-hidden': 'true' }));
